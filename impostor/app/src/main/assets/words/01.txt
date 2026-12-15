@@ -89,7 +89,7 @@ Chocolate caliente|invierno;dulce;taza;merienda;espeso
 Champán|burbujas;brindis;fiesta;Navidad;celebrar
 Whisky|fuerte;hielo;vaso;alcohol;caro
 Ginebra|tónica;copa;noche;alcohol;limón
-Limonada|fresca;ácida;verano;ácida;jarra
+Limonada|fresca;ácida;verano;jarra;azúcar
 Horchata|blanca;fresquita;verano;dulce;Valencia
 Tequila|México;sal;chupito;fuerte;fiesta
 Red Bull|energía;lata;cafeína;noche;examen
