@@ -40,7 +40,7 @@ Jamón|cerdo;España;bocadillo;sal;tabla
 Pollo frito|crujiente;fast food;aceite;cena;menú
 Ensalada|verde;sano;lechuga;verano;dieta
 Espaguetis|pasta;salsa;Italia;tenedor;cena
-Pan|desayuno;harina;harina;barra;comer
+Pan|desayuno;harina;tostada;barra;comer
 Tarta|dulce;cumpleaños;postre;porción;fiesta
 Churros|chocolate;desayuno;dulce;fritos;feria
 Palomitas|cine;maíz;sal;película;snack
