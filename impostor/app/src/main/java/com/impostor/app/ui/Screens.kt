@@ -2,7 +2,13 @@ package com.impostor.app.ui
 
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.*
-import androidx.compose.foundation.gestures.detectTapGestures
+import androidx.compose.animation.core.Animatable
+import androidx.compose.animation.core.spring
+import androidx.compose.animation.core.tween
+import androidx.compose.foundation.gestures.detectVerticalDragGestures
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.ui.graphics.graphicsLayer
+import kotlinx.coroutines.launch
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.grid.GridCells
@@ -206,23 +212,24 @@ private fun CategoriesScreen(vm: GameViewModel, haze: HazeState) {
 
 // ───────────────────────── Reparto de roles ─────────────────────────
 
+private const val SEALED = 0   // nadie ha abierto la carta
+private const val REVEALED = 1 // se está viendo el rol
+private const val OPENED = 2   // ya se abrió y se ocultó: no se puede volver a abrir
+
 @Composable
 private fun RevealScreen(vm: GameViewModel, onMood: (Mood) -> Unit) {
     val round = vm.round ?: return
     val i = vm.revealIndex
     val name = round.players[i]
     val isImpostor = i in round.impostors
-    var holding by remember(i) { mutableStateOf(false) }
-    var seen by remember(i) { mutableStateOf(false) }
+    // Cada jugador tiene su propia carta: sellada → abierta (una sola vez) → cerrada.
+    var phase by rememberSaveable(i, vm.roundId) { mutableIntStateOf(SEALED) }
     val haptic = LocalHapticFeedback.current
 
-    LaunchedEffect(holding, i) {
-        onMood(if (!holding) Mood.Neutral else if (isImpostor) Mood.Impostor else Mood.Crew)
+    LaunchedEffect(phase, i) {
+        onMood(if (phase != REVEALED) Mood.Neutral else if (isImpostor) Mood.Impostor else Mood.Crew)
     }
     DisposableEffect(Unit) { onDispose { onMood(Mood.Neutral) } }
-
-    val tint = when { !holding -> AG.SurfaceStrong; isImpostor -> AG.ImpostorGlass; else -> AG.CrewGlass }
-    val edgeColor = when { !holding -> AG.GlassHighlight; isImpostor -> AG.ImpostorGlow.copy(alpha = .7f); else -> AG.CrewGlow.copy(alpha = .8f) }
 
     Column(
         Modifier.fillMaxSize().padding(Sp.s5.dp),
@@ -230,52 +237,116 @@ private fun RevealScreen(vm: GameViewModel, onMood: (Mood) -> Unit) {
     ) {
         Text("Jugador ${i + 1} de ${round.players.size}", style = T.subheadline.copy(color = AG.InkSecondary))
         Text(name, style = T.display, textAlign = TextAlign.Center)
-        Box(
-            Modifier.weight(1f).fillMaxWidth()
-                .glassFlat(cardShape(Rd.xxl), tint, Brush.verticalGradient(listOf(edgeColor, AG.GlassEdge)))
-                .pointerInput(i) {
-                    detectTapGestures(onPress = {
-                        holding = true; seen = true
-                        haptic.performHapticFeedback(HapticFeedbackType.LongPress)
-                        tryAwaitRelease()
-                        holding = false
-                    })
-                },
-            contentAlignment = Alignment.Center
-        ) {
-            when {
-                !holding -> Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(Sp.s6.dp)) {
-                    Icon(Icons.Default.Lock, null, tint = AG.InkSecondary, modifier = Modifier.size(40.dp))
-                    Spacer(Modifier.height(Sp.s3.dp))
-                    Text("Mantén pulsado para ver tu rol", style = T.headline, textAlign = TextAlign.Center)
-                    Text("Que nadie más mire la pantalla.", style = T.subheadline.copy(color = AG.InkSecondary), textAlign = TextAlign.Center)
-                }
-                isImpostor -> Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(Sp.s6.dp)) {
-                    Text("Eres el", style = T.headline.copy(color = AG.InkSecondary))
-                    Text("IMPOSTOR", style = T.display.copy(color = AG.Danger, fontSize = 40.sp))
-                    Spacer(Modifier.height(Sp.s5.dp))
-                    when (round.hintMode) {
-                        HintMode.HINT -> {
-                            Text("Tu pista", style = T.subheadline.copy(color = AG.InkSecondary))
-                            Text(round.hint ?: "", style = T.title1, textAlign = TextAlign.Center)
-                        }
-                        HintMode.CATEGORY -> {
-                            Text("Categoría", style = T.subheadline.copy(color = AG.InkSecondary))
-                            Text(round.category.name, style = T.title1, textAlign = TextAlign.Center)
-                        }
-                        HintMode.NONE -> Text("No tienes ninguna pista. Disimula.", style = T.callout.copy(color = AG.InkSecondary), textAlign = TextAlign.Center)
+
+        BoxWithConstraints(Modifier.weight(1f).fillMaxWidth().clip(cardShape(Rd.xxl))) {
+            val h = constraints.maxHeight.toFloat()
+            val scope = rememberCoroutineScope()
+            val lift = remember(i, vm.roundId) { Animatable(0f) } // 0 = cubierta, -h = cubierta fuera
+
+            // Capa inferior: el rol (solo existe mientras se abre o se está viendo)
+            if (phase != OPENED && (phase == REVEALED || lift.value < 0f)) {
+                RoleCard(round, i, isImpostor)
+            }
+
+            // Cubierta: carta sellada / carta ya abierta
+            if (phase != REVEALED) {
+                val opened = phase == OPENED
+                Column(
+                    Modifier.fillMaxSize()
+                        .graphicsLayer { translationY = lift.value }
+                        .glassFlat(
+                            cardShape(Rd.xxl), AG.SurfaceStrong,
+                            Brush.verticalGradient(listOf(if (opened) AG.Danger.copy(alpha = .7f) else AG.GlassHighlight, AG.GlassEdge))
+                        )
+                        .then(
+                            if (opened) Modifier else Modifier.pointerInput(i, vm.roundId) {
+                                detectVerticalDragGestures(
+                                    onDragEnd = {
+                                        scope.launch {
+                                            if (-lift.value > h * .55f) {
+                                                haptic.performHapticFeedback(HapticFeedbackType.LongPress)
+                                                lift.animateTo(-h, tween(220))
+                                                phase = REVEALED
+                                            } else lift.animateTo(0f, spring())
+                                        }
+                                    },
+                                    onDragCancel = { scope.launch { lift.animateTo(0f, spring()) } },
+                                    onVerticalDrag = { change, dy ->
+                                        change.consume()
+                                        scope.launch { lift.snapTo((lift.value + dy).coerceIn(-h, 0f)) }
+                                    }
+                                )
+                            }
+                        )
+                        .padding(Sp.s6.dp),
+                    horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center
+                ) {
+                    if (opened) {
+                        Icon(Icons.Default.Check, null, tint = AG.Danger, modifier = Modifier.size(40.dp))
+                        Spacer(Modifier.height(Sp.s3.dp))
+                        Text("Carta abierta", style = T.title2, textAlign = TextAlign.Center)
+                        Text(
+                            "Si la has abierto tú, pasa el móvil. Si no, alguien la ha mirado antes: reparte de nuevo.",
+                            style = T.subheadline.copy(color = AG.InkSecondary), textAlign = TextAlign.Center
+                        )
+                    } else {
+                        Icon(Icons.Default.Lock, null, tint = AG.Accent, modifier = Modifier.size(36.dp))
+                        Spacer(Modifier.height(Sp.s3.dp))
+                        Text("Carta sellada", style = T.title2, textAlign = TextAlign.Center)
+                        Text("Nadie la ha abierto todavía.", style = T.subheadline.copy(color = AG.InkSecondary), textAlign = TextAlign.Center)
+                        Spacer(Modifier.height(Sp.s7.dp))
+                        Icon(Icons.Default.KeyboardArrowUp, null, tint = AG.InkSecondary, modifier = Modifier.size(32.dp))
+                        Text("Desliza hacia arriba para ver tu rol", style = T.headline, textAlign = TextAlign.Center)
+                        Text("Que nadie más mire la pantalla.", style = T.footnote.copy(color = AG.InkSecondary), textAlign = TextAlign.Center)
                     }
-                }
-                else -> Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(Sp.s6.dp)) {
-                    Text("La palabra es", style = T.headline.copy(color = AG.InkSecondary))
-                    Text(round.word.text, style = T.display.copy(color = AG.Accent, fontSize = 42.sp, lineHeight = 48.sp), textAlign = TextAlign.Center)
-                    Spacer(Modifier.height(Sp.s3.dp))
-                    Text(round.category.name, style = T.subheadline.copy(color = AG.InkSecondary))
                 }
             }
         }
-        val last = i + 1 >= round.players.size
-        PrimaryButton(if (last) "Empezar el debate" else "Siguiente jugador", enabled = seen && !holding) { vm.nextReveal() }
+
+        when (phase) {
+            REVEALED -> PrimaryButton("Ocultar rol") { phase = OPENED }
+            OPENED -> {
+                val last = i + 1 >= round.players.size
+                PrimaryButton(if (last) "Empezar el debate" else "Siguiente jugador") { vm.nextReveal() }
+                Text(
+                    "Repartir de nuevo", style = T.subheadline.copy(color = AG.Danger),
+                    modifier = Modifier.pressable { vm.start() }.padding(Sp.s2.dp)
+                )
+            }
+            else -> Spacer(Modifier.height(56.dp)) // el botón de pasar no existe hasta haber visto el rol
+        }
+    }
+}
+
+@Composable
+private fun RoleCard(round: com.impostor.app.game.Round, i: Int, isImpostor: Boolean) {
+    val tint = if (isImpostor) AG.ImpostorGlass else AG.CrewGlass
+    val edge = if (isImpostor) AG.ImpostorGlow.copy(alpha = .7f) else AG.CrewGlow.copy(alpha = .8f)
+    Column(
+        Modifier.fillMaxSize().glassFlat(cardShape(Rd.xxl), tint, Brush.verticalGradient(listOf(edge, AG.GlassEdge))).padding(Sp.s6.dp),
+        horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center
+    ) {
+        if (isImpostor) {
+            Text("Eres el", style = T.headline.copy(color = AG.InkSecondary))
+            Text("IMPOSTOR", style = T.display.copy(color = AG.Danger, fontSize = 40.sp))
+            Spacer(Modifier.height(Sp.s5.dp))
+            when (round.hintMode) {
+                HintMode.HINT -> {
+                    Text("Tu pista", style = T.subheadline.copy(color = AG.InkSecondary))
+                    Text(round.hint ?: "", style = T.title1, textAlign = TextAlign.Center)
+                }
+                HintMode.CATEGORY -> {
+                    Text("Categoría", style = T.subheadline.copy(color = AG.InkSecondary))
+                    Text(round.category.name, style = T.title1, textAlign = TextAlign.Center)
+                }
+                HintMode.NONE -> Text("No tienes ninguna pista. Disimula.", style = T.callout.copy(color = AG.InkSecondary), textAlign = TextAlign.Center)
+            }
+        } else {
+            Text("La palabra es", style = T.headline.copy(color = AG.InkSecondary))
+            Text(round.word.text, style = T.display.copy(color = AG.Accent, fontSize = 42.sp, lineHeight = 48.sp), textAlign = TextAlign.Center)
+            Spacer(Modifier.height(Sp.s3.dp))
+            Text(round.category.name, style = T.subheadline.copy(color = AG.InkSecondary))
+        }
     }
 }
 

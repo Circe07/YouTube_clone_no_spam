@@ -18,6 +18,8 @@ class GameViewModel(app: Application) : AndroidViewModel(app) {
     var screen by mutableStateOf(Screen.HOME); private set
     var round by mutableStateOf<Round?>(null); private set
     var revealIndex by mutableIntStateOf(0); private set
+    /** Cambia en cada reparto: así las cartas vuelven a estar selladas. */
+    var roundId by mutableIntStateOf(0); private set
 
     val allIds get() = categories.map { it.id }.toSet()
     val effectiveCategories get() = settings.enabledCategories.ifEmpty { allIds }
@@ -49,6 +51,7 @@ class GameViewModel(app: Application) : AndroidViewModel(app) {
         replacePlayers(cleaned)
         round = factory.create(categories, cleaned, settings)
         revealIndex = 0
+        roundId++
         screen = Screen.REVEAL
     }
 
