@@ -33,7 +33,11 @@ class RoundFactory(private val storage: Storage, private val random: Random = Ra
             recent = recent.filter { it !in keys }
             candidates = pool
         }
-        val (category, word) = candidates.random(random)
+        // Aleatoriedad real: primero se sortea la categoría (todas pesan igual) y luego la palabra,
+        // así las categorías pequeñas no quedan eclipsadas por las grandes.
+        val byCategory = candidates.groupBy({ it.first }, { it.second })
+        val category = byCategory.keys.random(random)
+        val word = byCategory.getValue(category).random(random)
         storage.recentWords = (recent + word.key).takeLast(RECENT_LIMIT)
 
         val hint = if (settings.hintMode == HintMode.HINT) pickHint(word) else null

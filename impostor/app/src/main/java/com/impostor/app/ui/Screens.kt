@@ -3,6 +3,7 @@ package com.impostor.app.ui
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.layout.*
@@ -125,6 +126,29 @@ private fun HomeScreen(vm: GameViewModel) {
                 }
             }
             item {
+                Card("¿Qué ve el impostor?") {
+                    HintMode.entries.forEach { m ->
+                        val on = s.hintMode == m
+                        Row(
+                            Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp))
+                                .background(if (on) Accent2.copy(alpha = .35f) else Surface2)
+                                .border(if (on) 2.dp else 0.dp, if (on) Accent2 else Color.Transparent, RoundedCornerShape(14.dp))
+                                .clickable { vm.update { copy(hintMode = m) } }
+                                .padding(14.dp),
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            Text(m.emoji, fontSize = 26.sp)
+                            Spacer(Modifier.width(12.dp))
+                            Column(Modifier.weight(1f)) {
+                                Text(m.label, fontWeight = FontWeight.Bold)
+                                Text(m.description, color = TextDim, fontSize = 12.sp)
+                            }
+                            RadioButton(on, { vm.update { copy(hintMode = m) } })
+                        }
+                    }
+                }
+            }
+            item {
                 Card("Ajustes") {
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         Column(Modifier.weight(1f)) {
@@ -137,12 +161,6 @@ private fun HomeScreen(vm: GameViewModel) {
                             { if (s.impostors < vm.maxImpostors) vm.update { copy(impostors = impostors + 1) } }
                         )
                     }
-                    Text("Ayuda para el impostor", fontWeight = FontWeight.SemiBold)
-                    ChipRow(HintMode.entries.map { it.label }, HintMode.entries.indexOf(s.hintMode)) { i ->
-                        vm.update { copy(hintMode = HintMode.entries[i]) }
-                    }
-                    if (s.hintMode == HintMode.HINT)
-                        Text("Cada vez sale una pista distinta para la misma palabra, así no se delata.", color = TextDim, fontSize = 12.sp)
                     Text("Temporizador de debate", fontWeight = FontWeight.SemiBold)
                     val times = listOf(0, 2, 3, 5, 8, 10)
                     ChipRow(times.map { if (it == 0) "Sin" else "$it min" }, times.indexOf(s.timerMinutes).coerceAtLeast(0)) { i ->

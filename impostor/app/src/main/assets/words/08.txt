@@ -1,0 +1,125 @@
+## juguetes|🪀|Juguetes y juegos
+Lego|ladrillos;construir;piezas;pisar;danés
+Muñeca|pelo;vestir;niña;ojos;Barbie
+Peluche|abrazar;oso;suave;cama;relleno
+Puzzle|piezas;encajar;cuadro;caja;mesa
+Monopoly|propiedades;dinero;cárcel;tablero;hoteles
+Parchís|dados;fichas;comer;casa;cuatro colores
+Ajedrez|reina;jaque;tablero;torre;peón
+Cartas|baraja;póker;mus;mano;naipes
+Pelota|botar;rodar;redonda;parque;patio
+Patinete|ruedas;empujar;manillar;calle;niño
+Bicicleta|ruedines;pedales;caída;cadena;timbre
+Tobogán|parque;subir;deslizarse;columpio;niños
+Cometa|viento;hilo;volar;cielo;primavera
+Pistola de agua|verano;mojar;disparar;piscina;niños
+Slime|pegajoso;moco;colores;estirar;mezcla
+Spinner|girar;dedos;moda;rodamientos;juguete
+Trompo|cuerda;girar;madera;punta;juego antiguo
+Cromos|álbum;pegar;repetidos;futbolistas;intercambiar
+Escondite|contar;esconderse;buscar;un, dos, tres;niños
+Dominó|fichas;puntos;doble seis;mesa;abuelos
+Twister|colores;alfombra;retorcerse;ruleta;manos y pies
+Jenga|torre;bloques;caer;cuidado;madera
+Plastilina|moldear;colores;Play-Doh;niños;figuras
+Hula hoop|aro;cadera;girar;circo;ejercicio
+## marinos|🐠|Mar y animales marinos
+Ballena|enorme;mamífero;chorro;Moby Dick;azul
+Tiburón blanco|aleta;dientes;Spielberg;depredador;mar
+Pulpo|tentáculos;ocho;tinta;ventosas;Paul
+Estrella de mar|cinco puntas;playa;arena;Patricio;equinodermo
+Caballito de mar|macho;embarazado;pequeño;cabeza de caballo;corales
+Medusa|picadura;transparente;tentáculos;playa;gelatina
+Cangrejo|pinzas;lateral;caparazón;playa;Sebastián
+Delfín|inteligente;saltar;mamífero;sonar;Flipper
+Foca|aletas;bigotes;Ártico;aplaudir;hielo
+Pingüino|frac;hielo;Antártida;caminar;colonia
+Orca|blanco y negro;asesina;Willy;manada;depredadora
+Pez payaso|Nemo;anémona;naranja;arrecife;rayas
+Raya|manta;plana;aguijón;fondo;aletas
+Calamar|tinta;gigante;tentáculos;rabas;aros
+Langosta|pinzas;rojo;lujo;mariscos;cocida
+Almeja|concha;perla;playa;abrir;molusco
+Cocodrilo marino|reptil;enorme;dientes;Australia;costa
+Nutria|río;juguetona;agarrarse;peluda;piedra
+Manatí|sirena;lento;vegetariano;Caribe;vaca marina
+Morsa|colmillos;Ártico;bigotes;hielo;gorda
+Tortuga marina|caparazón;playa;huevos;longeva;nadar
+Pez globo|inflarse;veneno;fugu;redondo;espinas
+Anguila|serpiente;eléctrica;alargada;río;resbaladiza
+Coral|arrecife;colorido;Australia;blanquear;mar
+## dulces|🍬|Dulces y golosinas
+Chicle|masticar;globo;pegar;menta;boca
+Piruleta|palo;caramelo;lamer;colores;Chupa Chups
+Gominolas|gelatina;ositos;colores;bolsa;dulce
+Nutella|crema;avellanas;desayuno;untar;bote
+Oreo|galleta;negra;crema;mojar;leche
+Tarta de queso|horno;cremosa;base;porción;La Viña
+Helado|cucurucho;bola;frío;verano;sabor
+Algodón de azúcar|feria;nube;rosa;palo;pegajoso
+Magdalena|desayuno;papel;horno;bizcocho;Proust
+Chocolate negro|cacao;amargo;onza;tableta;sano
+Flan|caramelo;huevo;postre;tembloroso;abuela
+Turrón|Navidad;almendra;blando;duro;Jijona
+Roscón|Reyes;sorpresa;haba;nata;fruta
+Brownie|chocolate;bizcocho;nueces;cuadrado;horno
+Caramelo|envoltorio;azúcar;chupar;duro;bolsa
+Palomitas|cine;maíz;sal;cubo;microondas
+Mazapán|Toledo;almendra;Navidad;figura;polvorones
+Churros|chocolate;aceite;feria;desayuno;azúcar
+Crepe|sartén;fina;Nutella;doblar;Francia
+Gofre|cuadrícula;Bélgica;nata;fresas;plancha
+Bombón|caja;regalo;relleno;chocolate;Ferrero
+Tarta de cumpleaños|velas;soplar;nata;porción;fiesta
+Natillas|cuchara;vainilla;galleta;postre;huevo
+Donut|agujero;glaseado;azúcar;Homer;rosquilla
+## vacaciones|✈️|Vacaciones y viajes
+Maleta|ropa;equipaje;ruedas;facturar;cremallera
+Pasaporte|sello;viaje;foto;aeropuerto;país
+Hotel|recepción;habitación;desayuno;estrellas;llave
+Camping|tienda;fuego;mosquitos;mochila;naturaleza
+Crucero|cubierta;buffet;puertos;lujo;mar
+Playa|arena;toalla;sombrilla;olas;bronceado
+Piscina|chapuzón;cloro;bañador;toalla;verano
+Mapa|rutas;papel;doblar;perdido;tesoro
+Brújula|norte;aguja;orientarse;explorador;magnética
+Autocaravana|camper;ruta;cama;cocina;libertad
+Tren|raíles;ventanilla;vagón;estación;billete
+Aeropuerto|embarque;controles;terminal;retraso;maleta
+Souvenir|recuerdo;imán;tienda;regalo;turista
+Selfie|móvil;foto;brazo;palo;sonrisa
+Todo incluido|pulsera;buffet;barra libre;hotel;vacaciones
+Apartamento|alquiler;Airbnb;llaves;playa;cocina
+Mochilero|mochila;albergue;viaje;barato;aventura
+Safari|Kenia;leones;jeep;sabana;binoculares
+Esquí|nieve;forfait;montaña;botas;invierno
+Parque temático|montañas rusas;colas;mascotas;entrada;diversión
+Protector solar|crema;sol;quemadura;factor;playa
+Chanclas|pies;playa;goma;verano;piscina
+Tumbona|descansar;sol;playa;plegable;siesta
+Excursión|ruta;senderismo;bocadillo;guía;naturaleza
+## cantantes|🎶|Cantantes y grupos
+Michael Jackson|moonwalk;Thriller;guante;rey del pop;baile
+Queen|Freddie Mercury;Bohemian Rhapsody;rock;Londres;bigote
+The Beatles|Liverpool;Yellow Submarine;cuatro;Abbey Road;melenas
+Madonna|reina del pop;Like a Virgin;transformación;Vogue;rubia
+Shakira|Colombia;caderas;Waka Waka;loba;barranquillera
+Bad Bunny|Puerto Rico;conejo;trap;reguetón;Benito
+Rosalía|flamenco;Motomami;Barcelona;uñas;Malamente
+Dua Lipa|inglesa;Levitating;pelo negro;pop;albanesa
+Ed Sheeran|pelirrojo;guitarra;Shape of You;loop;inglés
+Taylor Swift|Swifties;Eras;country;pop;ex
+Beyoncé|reina B;Lemonade;Destiny's Child;Jay-Z;diva
+Rihanna|Barbados;Umbrella;Fenty;maquillaje;Super Bowl
+Maluma|Medellín;paisa;reguetón;pretty boy;latino
+Karol G|bichota;Colombia;pelo azul;Tusa;reguetón
+Estopa|Cornellà;hermanos;rumba;catalanes;Cuando amas
+Alejandro Sanz|Corazón partío;Madrid;pianista;romántico;voz
+Melendi|Asturias;Barba de dos días;gorra;ocurrencias;cantante
+Enrique Iglesias|Hero;Bailamos;padre;español;latino
+Daddy Yankee|Gasolina;reguetón;Puerto Rico;Dura;gafas
+Eminem|rap;Detroit;Slim Shady;8 Mile;rubio
+Bob Marley|reggae;Jamaica;rastas;Redemption Song;marihuana
+AC/DC|Back in Black;rock;Angus Young;colegial;rayo
+Coldplay|Chris Martin;Yellow;pulseras;británico;Paradise
+Adele|Hello;inglesa;voz;baladas;Londres

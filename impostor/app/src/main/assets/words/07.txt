@@ -1,0 +1,150 @@
+## coches|🚘|Coches
+Ferrari|rojo;Maranello;caballo;F1;velocidad
+Lamborghini|toro;Italia;superdeportivo;amarillo;Aventador
+Tesla|eléctrico;Musk;autopilot;Model S;batería
+Mercedes|estrella;alemán;lujo;Clase A;Stuttgart
+BMW|hélice;bávaro;placer de conducir;Serie 3;alemán
+Seat|Barcelona;Martorell;Ibiza;español;León
+Volkswagen|Escarabajo;Golf;alemán;Wolfsburgo;pueblo
+Porsche|911;Stuttgart;deportivo;Carrera;alemán
+Toyota|Corolla;Prius;japonés;híbrido;fiable
+Fiat 500|pequeño;italiano;ciudad;Cinquecento;redondo
+Mini|británico;Cooper;pequeño;Londres;divertido
+Jeep|todoterreno;Wrangler;barro;campo;americano
+Ford Mustang|caballo;americano;muscle car;V8;Bullitt
+Batmóvil|Gotham;negro;alas;héroe;Batman
+Rolls-Royce|lujo;chófer;Inglaterra;alfombra;estatuilla
+Land Rover|Defender;todoterreno;inglés;safari;campo
+Renault|rombo;francés;Clio;Megane;Twingo
+Citroën|chevrones;2CV;francés;Picasso;Xsara
+Audi|cuatro aros;Ingolstadt;Quattro;alemán;A4
+Hyundai|coreano;Tucson;Corea;i20;Kona
+Ambulancia|sirena;urgencias;blanca;camilla;luz azul
+Autocaravana|camping;cama;viaje;cocina;vacaciones
+Descapotable|sin techo;verano;viento;pelo;lujo
+Furgoneta Volkswagen|hippie;flores;años 60;camper;paz
+## ciencia|🔬|Ciencia
+Átomo|protón;neutrón;electrón;pequeño;núcleo
+Gravedad|Newton;manzana;caer;peso;Tierra
+Microscopio|lente;células;bacterias;laboratorio;aumento
+ADN|doble hélice;genes;herencia;código;Watson
+Electricidad|corriente;cables;voltio;enchufe;rayo
+Volcán|lava;erupción;magma;cráter;ceniza
+Dinosaurio|extinción;fósil;Jurásico;meteorito;T-Rex
+Evolución|Darwin;especies;adaptación;selección;mono
+Vacuna|aguja;inmunidad;virus;pinchazo;enfermedad
+Tabla periódica|elementos;Mendeléyev;símbolos;química;oro
+Planeta|órbita;Sol;redondo;Tierra;sistema
+Imán|polos;atraer;hierro;nevera;campo
+Oxígeno|respirar;aire;gas;O2;vida
+Fósil|piedra;hueso;antiguo;paleontólogo;huella
+Telescopio|lente;estrellas;Galileo;observar;cielo
+Termómetro|fiebre;grados;mercurio;temperatura;enfermedad
+Laboratorio|bata;probetas;experimento;científico;gafas
+Rayo láser|luz;rojo;puntero;cirugía;haz
+Cohete|NASA;combustible;espacio;lanzamiento;despegue
+Reloj de arena|granos;tiempo;vidrio;minutos;girar
+Fuego|llama;calor;quemar;humo;hoguera
+Eclipse|Sol;Luna;sombra;oscuridad;gafas
+Isaac Newton|manzana;gravedad;leyes;Inglaterra;peluca
+Marie Curie|radiactividad;Nobel;polonio;polaca;científica
+## retro|📼|Años 80 y 90
+Walkman|casete;cascos;Sony;música;portátil
+Casete|cinta;lápiz;grabar;rebobinar;música
+Tamagotchi|mascota virtual;huevo;alimentar;llavero;pitido
+Game Boy|portátil;Tetris;verde;Nintendo;pilas
+Furby|peluche;habla;ojos;robot;años 90
+Cubo de Rubik|colores;puzzle;caras;Rubik;girar
+Super Nintendo|consola;Mario;mando;cartuchos;16 bits
+Disco compacto|CD;láser;brillante;música;grabar
+VHS|videoclub;cinta;rebobinar;vídeo;película
+Teléfono fijo|cable;marcar;disco;casa;llamada
+Tetris|piezas;ruso;líneas;Game Boy;caer
+Dragon Ball|Goku;Cadena 3;kamehameha;esferas;años 90
+Los Pitufos|azules;setas;sábado;Gargamel;gorro
+Pokémon Rojo|Game Boy;Pikachu;Kanto;cartucho;Charmander
+Spice Girls|años 90;Girl Power;cinco;Inglaterra;Wannabe
+Backstreet Boys|boy band;años 90;bailes;Larger than Life;cinco
+Titanic película|Celine Dion;1997;Jack;Rose;iceberg
+Blockbuster|videoclub;alquiler;azul;domingo;VHS
+Polaroid|foto instantánea;agitar;blanco;cuadrada;flash
+Disquete|guardar;icono;ordenador;1,44;cuadrado
+MSN Messenger|zumbido;chat;nick;adolescentes;ordenador
+Tazos|chicle;patatas;fichas;colecciona;juego
+Yoyó|cuerda;truco;juguete;sube y baja;dedo
+Chupa Chups|piruleta;palo;caramelo;Dalí;Barcelona
+## kpop|🎤|K-pop y Corea
+BTS|ARMY;siete;Corea;Dynamite;boy band
+BLACKPINK|Lisa;Jennie;rosa;cuatro;Corea
+Seúl|capital;K-pop;Han;rascacielos;Corea del Sur
+Kimchi|picante;col;fermentado;Corea;plato
+Squid Game|juego;Corea;muñeca;verde;Netflix
+Gangnam Style|Psy;caballo;baile;vídeo;2012
+Parásitos|Oscar;Corea;sótano;familia;Bong Joon-ho
+Soju|licor;botellita verde;Corea;barbacoa;chupito
+Bibimbap|arroz;huevo;tazón;verduras;Corea
+Hanbok|traje tradicional;Corea;colores;falda;fiesta
+Dorama|serie coreana;romance;capítulos;Netflix;drama
+Fan club|fans;concierto;pancarta;idol;lightstick
+Lightstick|concierto;luz;fans;barra;K-pop
+Idol|trainee;fama;baile;grupo;agencia
+Tteokbokki|pastel de arroz;picante;callejero;Corea;rojo
+Kpop Demon Hunters|película;cazadoras;Netflix;Huntrix;animación
+Samsung|Corea;Galaxy;móviles;tecnología;azul
+Taekwondo|arte marcial;Corea;patada;cinturón;dobok
+Playlist|canciones;Spotify;lista;escuchar;mezcla
+Coreografía|baile;ensayo;sincronizado;pasos;grupo
+Skincare|rutina;crema;piel;coreana;mascarilla
+Webtoon|cómic;digital;móvil;viñetas;Corea
+Cosplay|disfraz;convención;personaje;manga;peluca
+Karaoke coreano|noraebang;cantar;sala;micrófono;noche
+## apps|📱|Apps y redes sociales
+WhatsApp|mensajes;verde;doble check;grupos;audios
+Instagram|fotos;stories;likes;seguidores;filtros
+TikTok|vídeos cortos;bailes;scroll;virales;Douyin
+YouTube|vídeos;suscribirse;creadores;canal;play rojo
+Facebook|Zuckerberg;muro;amigos;azul;perfil
+Twitter|X;tuits;pájaro;hashtag;140
+Snapchat|fantasma;efectos;snaps;racha;desaparece
+Netflix|series;streaming;maratón;roja;suscripción
+Spotify|música;playlist;verde;podcasts;canciones
+Tinder|deslizar;match;citas;llama;perfil
+Uber|conductor;viaje;app;coche;valoración
+Google Maps|rutas;GPS;calles;pin rojo;navegar
+Wallapop|segunda mano;vender;compra;verde;Barcelona
+Amazon|paquetes;Prime;compras;sonrisa;envío
+Twitch|streaming;directo;morado;gamers;suscriptores
+Discord|servidores;voz;gamers;chat;canales
+Telegram|avioncito;grupos;canales;mensajes;stickers
+LinkedIn|trabajo;perfil;contactos;CV;azul
+Pinterest|tableros;ideas;pines;inspiración;roja
+Shazam|canción;reconocer;música;escuchar;móvil
+Duolingo|búho;idiomas;racha;lecciones;verde
+Glovo|repartidor;comida;amarillo;bici;pedido
+Candy Crush|caramelos;niveles;vidas;móvil;combinar
+Zoom|videollamadas;reuniones;pandemia;pantalla;cámara
+## herramientas|🔧|Herramientas y bricolaje
+Martillo|clavos;golpear;mango;madera;Thor
+Destornillador|tornillos;punta;mango;estrella;girar
+Taladro|agujeros;broca;pared;ruido;enchufe
+Sierra|cortar;dientes;madera;serrín;mano
+Llave inglesa|tuercas;ajustar;fontanero;metal;mecánico
+Cinta métrica|medir;metros;enrollar;carpintero;extender
+Alicates|apretar;cables;pinzas;metal;cortar
+Pala|cavar;tierra;jardín;mango;enterrar
+Escalera|peldaños;subir;pintor;altura;mano
+Brocha|pintar;pared;cerdas;bote;rodillo
+Clavo|martillo;punta;madera;oxidado;colgar
+Tornillo|rosca;destornillador;apretar;cabeza;madera
+Cuerda|atar;nudo;trepar;cáñamo;larga
+Cinta aislante|cables;electricista;negra;pegar;rollo
+Nivel|burbuja;recto;horizontal;pared;albañil
+Lijadora|madera;suavizar;polvo;papel;vibrar
+Soldador|estaño;chispas;metal;electrónica;máscara
+Linterna|pilas;luz;oscuridad;camping;haz
+Cortacésped|jardín;hierba;ruido;domingo;gasolina
+Rastrillo|hojas;jardín;púas;otoño;recoger
+Tijeras de podar|plantas;jardín;ramas;cortar;seto
+Carretilla|obra;rueda;cargar;arena;empujar
+Caja de herramientas|taller;cerrada;mango;papá;metal
+Manguera|agua;jardín;regar;verano;grifo
