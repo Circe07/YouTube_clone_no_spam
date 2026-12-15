@@ -43,6 +43,11 @@ class Storage(context: Context) {
         }.toMap()
         set(v) = p.edit { putStringSet("lastHints", v.map { (k, n) -> "$k#$n" }.toSet()) }
 
+    /** Quién ha sido impostor últimamente (nombres, el más reciente al final) para repartir el rol con justicia. */
+    var impostorHistory: List<String>
+        get() = p.getString("impHistory", "")!!.split("\n").filter { it.isNotEmpty() }
+        set(v) = p.edit { putString("impHistory", v.joinToString("\n")) }
+
     /** Últimas palabras jugadas (más reciente al final) para no repetirlas pronto. */
     var recentWords: List<String>
         get() = p.getString("recent", "")!!.split("\n").filter { it.isNotEmpty() }
