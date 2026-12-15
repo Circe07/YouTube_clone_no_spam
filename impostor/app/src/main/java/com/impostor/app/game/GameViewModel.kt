@@ -5,7 +5,7 @@ import androidx.compose.runtime.*
 import androidx.lifecycle.AndroidViewModel
 import com.impostor.app.data.*
 
-enum class Screen { HOME, CATEGORIES, REVEAL, DISCUSS, RESULT }
+enum class Screen { HOME, CATEGORIES, REVEAL, DISCUSS, VOTE, GUESS, ELIMINATED, RESULT }
 
 class GameViewModel(app: Application) : AndroidViewModel(app) {
     private val storage = Storage(app)
@@ -20,6 +20,15 @@ class GameViewModel(app: Application) : AndroidViewModel(app) {
     var revealIndex by mutableIntStateOf(0); private set
     /** Cambia en cada reparto: así las cartas vuelven a estar selladas. */
     var roundId by mutableIntStateOf(0); private set
+
+    // ── Estado de la partida en curso ──
+    var alive by mutableStateOf<Set<Int>>(emptySet()); private set
+    var starter by mutableIntStateOf(0); private set
+    var votedOut by mutableIntStateOf(-1); private set
+    var discussRound by mutableIntStateOf(0); private set
+    var crewWon by mutableStateOf(true); private set
+    var endReason by mutableStateOf(""); private set
+    val votedWasImpostor get() = round?.impostors?.contains(votedOut) == true
 
     val allIds get() = categories.map { it.id }.toSet()
     val effectiveCategories get() = settings.enabledCategories.ifEmpty { allIds }
@@ -56,6 +65,40 @@ class GameViewModel(app: Application) : AndroidViewModel(app) {
     }
 
     fun nextReveal() {
-        if (revealIndex + 1 >= (round?.players?.size ?: 0)) screen = Screen.DISCUSS else revealIndex++
+        val r = round ?: return
+        if (revealIndex + 1 >= r.players.size) {
+            alive = r.players.indices.toSet(); starter = r.starter; discussRound = 0; votedOut = -1
+            screen = Screen.DISCUSS
+        } else revealIndex++
     }
+
+    /** Se vota a un jugador. Si era impostor tiene una última oportunidad: adivinar la palabra. */
+    fun vote(i: Int) {
+        votedOut = i
+        if (votedWasImpostor) screen = Screen.GUESS else { alive = alive - i; afterElimination() }
+    }
+
+    /** Resultado del intento del impostor expulsado. */
+    fun guess(correct: Boolean) {
+        if (correct) { finish(false, "El impostor ha adivinado la palabra."); return }
+        alive = alive - votedOut
+        afterElimination()
+    }
+
+    private fun afterElimination() {
+        val r = round ?: return
+        val imps = alive.count { it in r.impostors }
+        val crew = alive.size - imps
+        when {
+            imps == 0 -> finish(true, if (r.impostors.size == 1) "Habéis descubierto al impostor." else "Habéis descubierto a todos los impostores.")
+            crew <= imps -> finish(false, "Solo quedan impostores y un jugador: el impostor gana.")
+            else -> screen = Screen.ELIMINATED
+        }
+    }
+
+    fun continueDebate() {
+        starter = alive.random(); discussRound++; votedOut = -1; screen = Screen.DISCUSS
+    }
+
+    private fun finish(crewWins: Boolean, reason: String) { crewWon = crewWins; endReason = reason; screen = Screen.RESULT }
 }

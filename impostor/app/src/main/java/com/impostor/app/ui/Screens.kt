@@ -2,13 +2,10 @@ package com.impostor.app.ui
 
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.*
-import androidx.compose.animation.core.Animatable
-import androidx.compose.animation.core.spring
-import androidx.compose.animation.core.tween
-import androidx.compose.foundation.gestures.detectVerticalDragGestures
+import androidx.compose.foundation.gestures.detectTapGestures
+import androidx.compose.foundation.lazy.items
 import androidx.compose.runtime.saveable.rememberSaveable
-import androidx.compose.ui.graphics.graphicsLayer
-import kotlinx.coroutines.launch
+
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.grid.GridCells
@@ -50,7 +47,11 @@ fun AppRoot(vm: GameViewModel) {
     val haze = remember { HazeState() }
     var mood by remember { mutableStateOf(Mood.Neutral) }
     // El ambiente solo cambia mientras se ve un rol o el resultado
-    val ambient = if (vm.screen == Screen.RESULT) Mood.Impostor else if (vm.screen == Screen.REVEAL) mood else Mood.Neutral
+    val ambient = when (vm.screen) {
+        Screen.RESULT -> if (vm.crewWon) Mood.Crew else Mood.Impostor
+        Screen.REVEAL -> mood
+        else -> Mood.Neutral
+    }
 
     Box(Modifier.fillMaxSize().background(AG.Canvas)) {
         AmbientBackground(ambient, Modifier.fillMaxSize().hazeSource(haze))
@@ -60,6 +61,9 @@ fun AppRoot(vm: GameViewModel) {
                 Screen.CATEGORIES -> CategoriesScreen(vm, haze)
                 Screen.REVEAL -> RevealScreen(vm) { mood = it }
                 Screen.DISCUSS -> DiscussScreen(vm)
+                Screen.VOTE -> VoteScreen(vm)
+                Screen.GUESS -> GuessScreen(vm)
+                Screen.ELIMINATED -> EliminatedScreen(vm)
                 Screen.RESULT -> ResultScreen(vm)
             }
         }
@@ -212,22 +216,19 @@ private fun CategoriesScreen(vm: GameViewModel, haze: HazeState) {
 
 // ───────────────────────── Reparto de roles ─────────────────────────
 
-private const val SEALED = 0   // nadie ha abierto la carta
-private const val REVEALED = 1 // se está viendo el rol
-private const val OPENED = 2   // ya se abrió y se ocultó: no se puede volver a abrir
-
 @Composable
 private fun RevealScreen(vm: GameViewModel, onMood: (Mood) -> Unit) {
     val round = vm.round ?: return
     val i = vm.revealIndex
     val name = round.players[i]
     val isImpostor = i in round.impostors
-    // Cada jugador tiene su propia carta: sellada → abierta (una sola vez) → cerrada.
-    var phase by rememberSaveable(i, vm.roundId) { mutableIntStateOf(SEALED) }
+    var holding by remember(i, vm.roundId) { mutableStateOf(false) }
+    // Una vez visto el rol aparece "Siguiente". Si al recibir el móvil ya está ahí, alguien miró antes.
+    var seen by rememberSaveable(i, vm.roundId) { mutableStateOf(false) }
     val haptic = LocalHapticFeedback.current
 
-    LaunchedEffect(phase, i) {
-        onMood(if (phase != REVEALED) Mood.Neutral else if (isImpostor) Mood.Impostor else Mood.Crew)
+    LaunchedEffect(holding, i) {
+        onMood(if (!holding) Mood.Neutral else if (isImpostor) Mood.Impostor else Mood.Crew)
     }
     DisposableEffect(Unit) { onDispose { onMood(Mood.Neutral) } }
 
@@ -238,83 +239,39 @@ private fun RevealScreen(vm: GameViewModel, onMood: (Mood) -> Unit) {
         Text("Jugador ${i + 1} de ${round.players.size}", style = T.subheadline.copy(color = AG.InkSecondary))
         Text(name, style = T.display, textAlign = TextAlign.Center)
 
-        BoxWithConstraints(Modifier.weight(1f).fillMaxWidth().clip(cardShape(Rd.xxl))) {
-            val h = constraints.maxHeight.toFloat()
-            val scope = rememberCoroutineScope()
-            val lift = remember(i, vm.roundId) { Animatable(0f) } // 0 = cubierta, -h = cubierta fuera
-
-            // Capa inferior: el rol (solo existe mientras se abre o se está viendo)
-            if (phase != OPENED && (phase == REVEALED || lift.value < 0f)) {
-                RoleCard(round, i, isImpostor)
+        Box(
+            Modifier.weight(1f).fillMaxWidth().clip(cardShape(Rd.xxl)).pointerInput(i, vm.roundId) {
+                detectTapGestures(onPress = {
+                    holding = true; seen = true
+                    haptic.performHapticFeedback(HapticFeedbackType.LongPress)
+                    tryAwaitRelease()
+                    holding = false
+                })
             }
-
-            // Cubierta: carta sellada / carta ya abierta
-            if (phase != REVEALED) {
-                val opened = phase == OPENED
+        ) {
+            if (holding) RoleCard(round, i, isImpostor) else {
                 Column(
-                    Modifier.fillMaxSize()
-                        .graphicsLayer { translationY = lift.value }
-                        .glassFlat(
-                            cardShape(Rd.xxl), AG.SurfaceStrong,
-                            Brush.verticalGradient(listOf(if (opened) AG.Danger.copy(alpha = .7f) else AG.GlassHighlight, AG.GlassEdge))
-                        )
-                        .then(
-                            if (opened) Modifier else Modifier.pointerInput(i, vm.roundId) {
-                                detectVerticalDragGestures(
-                                    onDragEnd = {
-                                        scope.launch {
-                                            if (-lift.value > h * .55f) {
-                                                haptic.performHapticFeedback(HapticFeedbackType.LongPress)
-                                                lift.animateTo(-h, tween(220))
-                                                phase = REVEALED
-                                            } else lift.animateTo(0f, spring())
-                                        }
-                                    },
-                                    onDragCancel = { scope.launch { lift.animateTo(0f, spring()) } },
-                                    onVerticalDrag = { change, dy ->
-                                        change.consume()
-                                        scope.launch { lift.snapTo((lift.value + dy).coerceIn(-h, 0f)) }
-                                    }
-                                )
-                            }
-                        )
-                        .padding(Sp.s6.dp),
+                    Modifier.fillMaxSize().glassFlat(cardShape(Rd.xxl), AG.SurfaceStrong).padding(Sp.s6.dp),
                     horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center
                 ) {
-                    if (opened) {
-                        Icon(Icons.Default.Check, null, tint = AG.Danger, modifier = Modifier.size(40.dp))
-                        Spacer(Modifier.height(Sp.s3.dp))
-                        Text("Carta abierta", style = T.title2, textAlign = TextAlign.Center)
-                        Text(
-                            "Si la has abierto tú, pasa el móvil. Si no, alguien la ha mirado antes: reparte de nuevo.",
-                            style = T.subheadline.copy(color = AG.InkSecondary), textAlign = TextAlign.Center
-                        )
-                    } else {
-                        Icon(Icons.Default.Lock, null, tint = AG.Accent, modifier = Modifier.size(36.dp))
-                        Spacer(Modifier.height(Sp.s3.dp))
-                        Text("Carta sellada", style = T.title2, textAlign = TextAlign.Center)
-                        Text("Nadie la ha abierto todavía.", style = T.subheadline.copy(color = AG.InkSecondary), textAlign = TextAlign.Center)
-                        Spacer(Modifier.height(Sp.s7.dp))
-                        Icon(Icons.Default.KeyboardArrowUp, null, tint = AG.InkSecondary, modifier = Modifier.size(32.dp))
-                        Text("Desliza hacia arriba para ver tu rol", style = T.headline, textAlign = TextAlign.Center)
-                        Text("Que nadie más mire la pantalla.", style = T.footnote.copy(color = AG.InkSecondary), textAlign = TextAlign.Center)
-                    }
+                    Icon(Icons.Default.Lock, null, tint = AG.Accent, modifier = Modifier.size(40.dp))
+                    Spacer(Modifier.height(Sp.s3.dp))
+                    Text("Mantén pulsado para ver tu rol", style = T.title2, textAlign = TextAlign.Center)
+                    Text("Que nadie más mire la pantalla.", style = T.subheadline.copy(color = AG.InkSecondary), textAlign = TextAlign.Center)
+                    Spacer(Modifier.height(Sp.s6.dp))
+                    Text(
+                        "Si al recibir el móvil ya ves el botón «Siguiente», alguien ha mirado tu carta: repartid de nuevo.",
+                        style = T.footnote.copy(color = AG.InkTertiary), textAlign = TextAlign.Center
+                    )
                 }
             }
         }
 
-        when (phase) {
-            REVEALED -> PrimaryButton("Ocultar rol") { phase = OPENED }
-            OPENED -> {
-                val last = i + 1 >= round.players.size
-                PrimaryButton(if (last) "Empezar el debate" else "Siguiente jugador") { vm.nextReveal() }
-                Text(
-                    "Repartir de nuevo", style = T.subheadline.copy(color = AG.Danger),
-                    modifier = Modifier.pressable { vm.start() }.padding(Sp.s2.dp)
-                )
-            }
-            else -> Spacer(Modifier.height(56.dp)) // el botón de pasar no existe hasta haber visto el rol
-        }
+        if (seen && !holding) {
+            val last = i + 1 >= round.players.size
+            PrimaryButton(if (last) "Empezar el debate" else "Siguiente jugador") { vm.nextReveal() }
+            Text("Repartir de nuevo", style = T.subheadline.copy(color = AG.Danger), modifier = Modifier.pressable { vm.start() }.padding(Sp.s2.dp))
+        } else Spacer(Modifier.height(56.dp)) // el botón no existe hasta haber visto el rol
     }
 }
 
@@ -356,9 +313,10 @@ private fun RoleCard(round: com.impostor.app.game.Round, i: Int, isImpostor: Boo
 private fun DiscussScreen(vm: GameViewModel) {
     val round = vm.round ?: return
     val total = vm.settings.timerMinutes * 60
-    var left by remember { mutableIntStateOf(total) }
-    var running by remember { mutableStateOf(true) }
-    LaunchedEffect(running) { while (running && total > 0 && left > 0) { delay(1000); left-- } }
+    var left by remember(vm.discussRound) { mutableIntStateOf(total) }
+    var running by remember(vm.discussRound) { mutableStateOf(true) }
+    LaunchedEffect(running, vm.discussRound) { while (running && total > 0 && left > 0) { delay(1000); left-- } }
+    val inGame = vm.alive.sorted().joinToString(" · ") { round.players[it] }
 
     Column(
         Modifier.fillMaxSize().padding(Sp.s5.dp),
@@ -368,8 +326,8 @@ private fun DiscussScreen(vm: GameViewModel) {
             Modifier.fillMaxWidth().glassFlat(cardShape(Rd.xxl), AG.SurfaceStrong).padding(Sp.s7.dp),
             horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(Sp.s2.dp)
         ) {
-            Text("Empieza", style = T.headline.copy(color = AG.InkSecondary))
-            Text(round.players[round.starter], style = T.display.copy(color = AG.Accent), textAlign = TextAlign.Center)
+            Text(if (vm.discussRound == 0) "Empieza" else "Ronda ${vm.discussRound + 1} · empieza", style = T.headline.copy(color = AG.InkSecondary))
+            Text(round.players[vm.starter], style = T.display.copy(color = AG.Accent), textAlign = TextAlign.Center)
             Text("Por turnos, di una palabra relacionada. Después votad quién es el impostor.", style = T.subheadline.copy(color = AG.InkSecondary), textAlign = TextAlign.Center)
             if (total > 0) {
                 Spacer(Modifier.height(Sp.s4.dp))
@@ -380,12 +338,120 @@ private fun DiscussScreen(vm: GameViewModel) {
                 if (left == 0) Text("Se acabó el tiempo. A votar.", style = T.headline.copy(color = AG.Danger))
             }
         }
+        Text("En juego: $inGame", style = T.footnote.copy(color = AG.InkSecondary), textAlign = TextAlign.Center)
         if (total > 0) Row(horizontalArrangement = Arrangement.spacedBy(Sp.s3.dp)) {
             GlassButton(if (running) "Pausar" else "Seguir") { running = !running }
             GlassButton("+30 s") { left += 30 }
         }
-        Spacer(Modifier.height(Sp.s2.dp))
-        PrimaryButton("Revelar impostor", color = AG.ImpostorButton, onColor = Color.White) { vm.go(Screen.RESULT) }
+        PrimaryButton("Pasar a votar") { vm.go(Screen.VOTE) }
+    }
+}
+
+// ───────────────────────── Votación ─────────────────────────
+
+@Composable
+private fun VoteScreen(vm: GameViewModel) {
+    val round = vm.round ?: return
+    var sel by remember(vm.discussRound) { mutableIntStateOf(-1) }
+    Column(Modifier.fillMaxSize().padding(Sp.s5.dp), verticalArrangement = Arrangement.spacedBy(Sp.s4.dp)) {
+        Column {
+            Text("¿A quién votamos?", style = T.title1)
+            Text("Votad a la vez. Se expulsa a quien tenga más votos.", style = T.subheadline.copy(color = AG.InkSecondary))
+        }
+        LazyColumn(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Sp.s2.dp)) {
+            items(vm.alive.sorted()) { idx -> OptionRow(round.players[idx], selected = sel == idx) { sel = idx } }
+        }
+        PrimaryButton(
+            if (sel >= 0) "Expulsar a ${round.players[sel]}" else "Elige a un jugador",
+            enabled = sel >= 0, color = AG.ImpostorButton, onColor = Color.White
+        ) { vm.vote(sel) }
+        GlassButton("Volver al debate", Modifier.fillMaxWidth()) { vm.go(Screen.DISCUSS) }
+    }
+}
+
+// ───────────────────────── Última oportunidad del impostor ─────────────────────────
+
+private fun normalizeGuess(s: String): String {
+    val t = java.text.Normalizer.normalize(s.lowercase().trim(), java.text.Normalizer.Form.NFD)
+        .replace(Regex("\\p{Mn}+"), "").replace(Regex("[^a-z0-9 ]"), "").trim()
+    return t.replace(Regex("^(el|la|los|las|un|una) "), "")
+}
+
+@Composable
+private fun GuessScreen(vm: GameViewModel) {
+    val round = vm.round ?: return
+    val name = round.players[vm.votedOut]
+    var text by remember(vm.votedOut) { mutableStateOf("") }
+    var checked by remember(vm.votedOut) { mutableStateOf(false) }
+    val correct = normalizeGuess(text) == normalizeGuess(round.word.text)
+
+    Column(
+        Modifier.fillMaxSize().padding(Sp.s5.dp),
+        horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(Sp.s4.dp, Alignment.CenterVertically)
+    ) {
+        Column(
+            Modifier.fillMaxWidth().glassFlat(cardShape(Rd.xxl), AG.ImpostorGlass, Brush.verticalGradient(listOf(AG.ImpostorGlow.copy(alpha = .7f), AG.GlassEdge))).padding(Sp.s7.dp),
+            horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(Sp.s2.dp)
+        ) {
+            Text("Era el impostor", style = T.headline.copy(color = AG.InkSecondary))
+            Text(name, style = T.display.copy(color = AG.Danger), textAlign = TextAlign.Center)
+            Text("Tiene una última oportunidad: si adivina la palabra, gana.", style = T.subheadline.copy(color = AG.InkSecondary), textAlign = TextAlign.Center)
+        }
+        if (!checked) {
+            val shape = cardShape(Rd.md)
+            Row(
+                Modifier.fillMaxWidth().clip(shape).background(AG.GlassEdge.copy(alpha = .06f)).border(1.dp, AG.GlassEdge, shape).padding(Sp.s4.dp)
+            ) {
+                BasicTextField(
+                    value = text, onValueChange = { text = it }, singleLine = true, textStyle = T.title3,
+                    cursorBrush = SolidColor(AG.Accent), keyboardOptions = KeyboardOptions(imeAction = ImeAction.Done),
+                    modifier = Modifier.fillMaxWidth(),
+                    decorationBox = { inner -> if (text.isEmpty()) Text("Escribe la palabra", style = T.title3.copy(color = AG.InkTertiary)); inner() }
+                )
+            }
+            PrimaryButton("Comprobar palabra", enabled = text.isNotBlank()) {
+                if (correct) vm.guess(true) else checked = true
+            }
+        } else {
+            GlassCard("No es esa") {
+                Text("La palabra era «${round.word.text}».", style = T.callout.copy(color = AG.InkSecondary))
+                PrimaryButton("Continuar") { vm.guess(false) }
+                Text("Era correcto (sinónimo)", style = T.subheadline.copy(color = AG.Accent), modifier = Modifier.pressable { vm.guess(true) }.padding(Sp.s2.dp))
+            }
+        }
+    }
+}
+
+// ───────────────────────── Expulsado, la partida sigue ─────────────────────────
+
+@Composable
+private fun EliminatedScreen(vm: GameViewModel) {
+    val round = vm.round ?: return
+    val name = round.players[vm.votedOut]
+    val wasImpostor = vm.votedWasImpostor
+    val impsLeft = vm.alive.count { it in round.impostors }
+    Column(
+        Modifier.fillMaxSize().padding(Sp.s5.dp),
+        horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(Sp.s4.dp, Alignment.CenterVertically)
+    ) {
+        Column(
+            Modifier.fillMaxWidth().glassFlat(
+                cardShape(Rd.xxl), if (wasImpostor) AG.CrewGlass else AG.ImpostorGlass,
+                Brush.verticalGradient(listOf((if (wasImpostor) AG.CrewGlow else AG.ImpostorGlow).copy(alpha = .7f), AG.GlassEdge))
+            ).padding(Sp.s7.dp),
+            horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(Sp.s2.dp)
+        ) {
+            Text(name, style = T.display, textAlign = TextAlign.Center)
+            Text(
+                if (wasImpostor) "Era un impostor y no ha adivinado la palabra." else "Era inocente. No era el impostor.",
+                style = T.headline.copy(color = if (wasImpostor) AG.Accent else AG.Danger), textAlign = TextAlign.Center
+            )
+            Text(
+                if (impsLeft == 1) "Sigue habiendo 1 impostor entre vosotros." else "Siguen habiendo $impsLeft impostores entre vosotros.",
+                style = T.subheadline.copy(color = AG.InkSecondary), textAlign = TextAlign.Center
+            )
+        }
+        PrimaryButton("Seguir con otra ronda") { vm.continueDebate() }
     }
 }
 
@@ -395,25 +461,27 @@ private fun DiscussScreen(vm: GameViewModel) {
 private fun ResultScreen(vm: GameViewModel) {
     val round = vm.round ?: return
     val impostors = round.impostors.sorted().map { round.players[it] }
+    val crew = vm.crewWon
     Column(
         Modifier.fillMaxSize().padding(Sp.s5.dp),
         horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(Sp.s4.dp, Alignment.CenterVertically)
     ) {
         Column(
-            Modifier.fillMaxWidth().glassFlat(cardShape(Rd.xxl), AG.ImpostorGlass, Brush.verticalGradient(listOf(AG.ImpostorGlow.copy(alpha = .7f), AG.GlassEdge)))
-                .padding(Sp.s7.dp),
+            Modifier.fillMaxWidth().glassFlat(
+                cardShape(Rd.xxl), if (crew) AG.CrewGlass else AG.ImpostorGlass,
+                Brush.verticalGradient(listOf((if (crew) AG.CrewGlow else AG.ImpostorGlow).copy(alpha = .7f), AG.GlassEdge))
+            ).padding(Sp.s7.dp),
             horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(Sp.s2.dp)
         ) {
-            Text(if (impostors.size == 1) "El impostor era" else "Los impostores eran", style = T.headline.copy(color = AG.InkSecondary))
-            Text(impostors.joinToString(" y "), style = T.display.copy(color = AG.Danger), textAlign = TextAlign.Center)
+            Text(if (crew) "Ganan los buenos" else if (impostors.size == 1) "Gana el impostor" else "Ganan los impostores", style = T.display.copy(color = if (crew) AG.Accent else AG.Danger), textAlign = TextAlign.Center)
+            Text(vm.endReason, style = T.subheadline.copy(color = AG.InkSecondary), textAlign = TextAlign.Center)
         }
-        GlassCard("La palabra") {
-            Text(round.word.text, style = T.title1.copy(color = AG.Accent))
-            Text(round.category.name, style = T.subheadline.copy(color = AG.InkSecondary))
+        GlassCard(if (impostors.size == 1) "El impostor era" else "Los impostores eran") {
+            Text(impostors.joinToString(" y "), style = T.title1.copy(color = AG.Danger))
+            Text("La palabra: ${round.word.text} · ${round.category.name}", style = T.callout.copy(color = AG.InkSecondary))
             if (round.hint != null) Text("Pista del impostor: ${round.hint}", style = T.subheadline.copy(color = AG.InkSecondary))
         }
-        Spacer(Modifier.height(Sp.s2.dp))
-        PrimaryButton("Otra ronda") { vm.start() }
+        PrimaryButton("Otra partida") { vm.start() }
         GlassButton("Menú principal", Modifier.fillMaxWidth()) { vm.go(Screen.HOME) }
     }
 }

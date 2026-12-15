@@ -146,7 +146,7 @@ private fun StepperKey(onClick: () -> Unit, content: @Composable () -> Unit) {
 
 /** Fila seleccionable (radio visual): activa = accent-soft + borde accent + check. */
 @Composable
-fun OptionRow(title: String, subtitle: String, selected: Boolean, onClick: () -> Unit) {
+fun OptionRow(title: String, subtitle: String = "", selected: Boolean, onClick: () -> Unit) {
     val shape = cardShape(Rd.md)
     Row(
         Modifier.fillMaxWidth().clip(shape)
@@ -157,7 +157,7 @@ fun OptionRow(title: String, subtitle: String, selected: Boolean, onClick: () ->
     ) {
         Column(Modifier.weight(1f)) {
             Text(title, style = T.headline)
-            Text(subtitle, style = T.footnote.copy(color = AG.InkSecondary))
+            if (subtitle.isNotEmpty()) Text(subtitle, style = T.footnote.copy(color = AG.InkSecondary))
         }
         if (selected) Icon(Icons.Default.Check, null, tint = AG.Accent)
     }
