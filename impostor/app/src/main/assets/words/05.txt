@@ -1,125 +1,124 @@
 ## transporte|🚗|Transporte
-Avión|alas;aeropuerto;despegar;turbulencia;pasaporte
-Tren|vías;estación;vagón;andén;AVE
-Bicicleta|pedales;casco;ruedas;cadena;manillar
-Metro|subterráneo;líneas;estación;billete;túnel
-Autobús|parada;línea;conductor;pasajeros;urbano
-Barco|puerto;mar;ancla;capitán;cubierta
-Helicóptero|hélice;aspas;rescate;helipuerto;volar
-Moto|casco;dos ruedas;gasolina;carrera;Vespa
-Taxi|carrera;taxímetro;luz verde;ciudad;tarifa
-Submarino|periscopio;profundidad;torpedo;bajo el mar;amarillo
-Camión|carga;carretera;tráiler;transportista;remolque
-Patinete|eléctrico;ciudad;ruedas;manillar;niño
-Globo aerostático|cesta;aire caliente;cielo;fuego;Capadocia
-Ambulancia|sirena;emergencia;urgencias;camilla;blanca
-Cohete|NASA;lanzamiento;espacio;cuenta atrás;combustible
-Tranvía|raíles;ciudad;cable;lento;calle
-Teleférico|cable;montaña;cabina;altura;estación
-Furgoneta|reparto;carga;camper;pequeña;mudanza
-Crucero|vacaciones;cubierta;buffet;puerto;Titanic
-Tractor|campo;ruedas grandes;granja;arar;John Deere
-Coche|volante;gasolina;carretera;matrícula;conducir
-Skate|tabla;ruedas;truco;rampa;calle
-Caravana|camping;remolque;viaje;casa;vacaciones
-Camello|desierto;joroba;caravana;sed;transporte antiguo
+Avión|volar;cielo;viaje;aeropuerto;rápido
+Tren|estación;viaje;vías;vagones;rápido
+Bicicleta|ruedas;pedales;deporte;calle;paseo
+Metro|ciudad;subterráneo;estación;billete;trabajo
+Autobús|ciudad;parada;pasajeros;billete;conductor
+Barco|mar;viaje;puerto;agua;vacaciones
+Helicóptero|volar;hélices;ruido;rescate;cielo
+Moto|dos ruedas;casco;rápida;carretera;gasolina
+Taxi|ciudad;conductor;viaje;pagar;amarillo
+Submarino|mar;profundidad;agua;militar;bajo
+Camión|carretera;grande;carga;conductor;pesado
+Patinete|ruedas;ciudad;niños;rápido;calle
+Globo aerostático|cielo;volar;viaje;altura;aire
+Ambulancia|urgencia;hospital;sirena;rápida;emergencia
+Cohete|espacio;despegar;rápido;NASA;fuego
+Tranvía|ciudad;raíles;eléctrico;lento;calle
+Teleférico|montaña;altura;cabina;cable;turistas
+Furgoneta|carga;reparto;grande;mudanza;trabajo
+Crucero|mar;vacaciones;barco;lujo;viaje
+Tractor|campo;granja;grande;agricultor;ruedas
+Coche|conducir;carretera;volante;gasolina;familia
+Skate|tabla;ruedas;calle;jóvenes;trucos
+Caravana|vacaciones;camping;viaje;remolque;carretera
+Camello|desierto;animal;viaje;lento;joroba
 ## musica|🎸|Música e instrumentos
-Guitarra|cuerdas;púa;acordes;rock;acústica
-Piano|teclas;blancas y negras;pedales;Mozart;cola
-Batería|baquetas;platillos;bombo;ritmo;redoble
-Violín|arco;cuerdas;Stradivarius;orquesta;cuello
-Trompeta|metal;soplar;Louis Armstrong;jazz;pistones
-Flauta|soplar;agujeros;Hamelín;colegio;dulce
-Saxofón|jazz;metal;dorado;soplar;boquilla
-Arpa|cuerdas;ángeles;dorada;pellizcar;grande
-Acordeón|fuelle;botones;tango;plegar;folk
-Micrófono|cantar;karaoke;voz;escenario;cable
-Bajo|graves;cuatro cuerdas;grupo;rock;ritmo
-Ukelele|Hawái;cuatro cuerdas;pequeño;playa;tropical
-Tambor|baqueta;redoble;parche;desfile;golpear
-Castañuelas|flamenco;dedos;taconeo;madera;Andalucía
-Gaita|Galicia;fuelle;Escocia;soplar;céltica
-Piano de cola|concierto;gran;negro;teclas;sala
-Reggaetón|perreo;Puerto Rico;Daddy Yankee;baile;discoteca
-Rock|guitarra eléctrica;concierto;Rolling Stones;rebeldía;melena
-Flamenco|palmas;guitarra;baile;Andalucía;cante
-Ópera|soprano;teatro;aria;tragedia;Verdi
-Rap|rima;ritmo;freestyle;calle;micrófono
-Discoteca|bola de espejos;DJ;noche;baile;luces
-DJ|mesa de mezclas;discoteca;remix;auriculares;pinchar
-Karaoke|letra;pantalla;cantar;micrófono;desafinar
+Guitarra|cuerdas;música;rock;tocar;concierto
+Piano|teclas;música;tocar;negro;blanco
+Batería|ritmo;golpes;ruido;rock;platillos
+Violín|cuerdas;orquesta;clásica;música;tocar
+Trompeta|soplar;jazz;música;fuerte;metal
+Flauta|soplar;colegio;música;suave;agujeros
+Saxofón|jazz;soplar;música;dorado;sonido
+Arpa|cuerdas;ángeles;música;suave;grande
+Acordeón|fuelle;música;fiesta;folclore;tocar
+Micrófono|cantar;voz;escenario;altavoz;hablar
+Bajo|grave;grupo;cuerdas;rock;ritmo
+Ukelele|Hawái;pequeño;cuerdas;playa;guitarra
+Tambor|golpear;ritmo;ruido;desfile;palos
+Castañuelas|flamenco;baile;España;manos;ritmo
+Gaita|Escocia;Galicia;soplar;fiesta;tradicional
+Piano de cola|concierto;grande;elegante;música;negro
+Reggaetón|baile;fiesta;discoteca;ritmo;latino
+Rock|guitarras;concierto;fuerte;pelo largo;festival
+Flamenco|España;baile;guitarra;Andalucía;pasión
+Ópera|teatro;canto;clásica;elegante;voz
+Rap|rimas;calle;micrófono;ritmo;letras
+Discoteca|noche;baile;música;copas;luces
+DJ|música;fiesta;discoteca;mezclar;noche
+Karaoke|cantar;amigos;letra;micrófono;fiesta
 ## marcas|🏷️|Marcas
-Nike|swoosh;zapatillas;Just do it;deporte;Jordan
-Adidas|tres rayas;deportiva;alemana;trébol;zapatillas
-Apple|manzana mordida;iPhone;Mac;Cupertino;Jobs
-Samsung|Galaxy;Corea;móviles;televisores;azul
-Google|buscador;Android;Chrome;Maps;gigante
-Amazon|paquetes;Prime;Bezos;sonrisa;compras
-Netflix|series;maratón;roja;suscripción;streaming
-Coca-Cola|roja;botella;burbujas;Papá Noel;refresco
-McDonald's|arcos dorados;Happy Meal;hamburguesa;payaso;Big Mac
-Starbucks|sirena;café;vasos;verde;nombre
-Zara|moda;Inditex;Amancio;tiendas;ropa
-IKEA|muebles;sueco;albóndigas;montar;laberinto
-Ferrari|rojo;caballo;Maranello;velocidad;F1
-Lego|ladrillos;construir;pieza;danés;niños
-Disney|castillo;ratón;parques;princesas;magia
-Instagram|fotos;stories;likes;seguidores;filtro
-Spotify|música;verde;playlist;podcasts;suscripción
-Tesla|eléctrico;Musk;autopilot;coche;batería
-PlayStation|mando;Sony;consola;trofeos;juegos
-Nintendo|Mario;Switch;japonesa;consola;Zelda
-Louis Vuitton|bolsos;lujo;monograma;París;maletas
-Rolex|reloj;lujo;corona;suizo;caro
-Gucci|moda;lujo;Italia;doble G;bolso
-Red Bull|energética;alas;Fórmula 1;lata;extremo
+Nike|deporte;zapatillas;ropa;logo;famosa
+Adidas|deporte;zapatillas;rayas;ropa;famosa
+Apple|móviles;ordenadores;manzana;blanco;caro
+Samsung|móviles;Corea;televisores;tecnología;pantallas
+Google|buscar;internet;gigante;mapas;correo
+Amazon|compras;paquetes;internet;envío;Prime
+Netflix|series;películas;pantalla;suscripción;maratón
+McDonald's|hamburguesas;fast food;niños;patatas;amarillo
+Starbucks|café;vasos;verde;cafetería;caro
+Zara|ropa;tiendas;moda;España;centro comercial
+IKEA|muebles;sueco;montar;tienda;casa
+Ferrari|coche;rojo;rápido;caro;deportivo
+Lego|piezas;construir;niños;juguete;colores
+Disney|princesas;parques;películas;niños;magia
+Instagram|fotos;redes;seguidores;móvil;likes
+Spotify|música;canciones;móvil;listas;auriculares
+Tesla|eléctrico;coche;Musk;moderno;caro
+PlayStation|consola;juegos;mando;Sony;salón
+Nintendo|consola;Mario;juegos;Japón;niños
+Louis Vuitton|lujo;bolsos;caro;moda;París
+Rolex|relojes;lujo;caro;oro;Suiza
+Gucci|lujo;moda;caro;Italia;ropa
+Red Bull|energía;lata;alas;deporte;cafeína
 ## lugares|📍|Lugares
-Aeropuerto|vuelos;maletas;embarque;controles;pasaporte
-Hospital|urgencias;camas;médicos;batas;quirófano
-Colegio|clase;recreo;pupitre;profesor;timbre
-Biblioteca|silencio;libros;carnet;estantería;estudiar
-Cine|palomitas;pantalla;butacas;entrada;película
-Supermercado|carrito;cajas;pasillos;ofertas;compras
-Gimnasio|pesas;cinta;espejos;sudor;entrenador
-Playa|arena;olas;toalla;chiringuito;sombrilla
-Parque de atracciones|montaña rusa;algodón de azúcar;colas;noria;diversión
-Zoológico|jaulas;animales;entrada;cebra;niños
-Museo|cuadros;esculturas;silencio;guía;entradas
-Iglesia|campanas;altar;misa;bancos;cura
-Estadio|gradas;césped;afición;gol;marcador
-Banco|cajero;dinero;préstamo;cuentas;caja fuerte
-Cárcel|rejas;celda;presos;condena;fuga
-Castillo|torres;foso;rey;muralla;medieval
-Piscina|nadar;cloro;bañador;trampolín;toalla
-Discoteca|DJ;copas;baile;luces;madrugada
-Gasolinera|surtidor;combustible;repostar;tienda;coche
-Hotel|recepción;habitación;llave;estrellas;desayuno
-Farmacia|cruz verde;medicinas;receta;mostrador;guardia
-Cementerio|lápidas;flores;silencio;tumbas;Todos los Santos
-Granja|animales;establo;gallo;tractor;paja
-Mercado|puestos;fruta;regatear;pescadería;bullicio
+Aeropuerto|aviones;viaje;maletas;espera;vuelos
+Hospital|médicos;enfermos;salud;urgencias;camas
+Colegio|niños;clase;profesores;recreo;estudiar
+Biblioteca|libros;silencio;estudiar;leer;tranquila
+Cine|películas;palomitas;pantalla;butacas;oscuro
+Supermercado|compras;comida;carrito;cajas;pasillos
+Gimnasio|ejercicio;pesas;sudar;deporte;espejos
+Playa|arena;verano;mar;sol;toalla
+Parque de atracciones|diversión;montañas rusas;colas;niños;verano
+Zoológico|animales;niños;jaulas;entrada;paseo
+Museo|arte;historia;cuadros;visita;silencio
+Iglesia|rezar;boda;campanas;silencio;religión
+Estadio|fútbol;gradas;afición;partido;grande
+Banco|dinero;cajero;cuentas;oficina;colas
+Cárcel|rejas;presos;castigo;celdas;miedo
+Castillo|rey;antiguo;torres;piedra;historia
+Piscina|agua;verano;nadar;bañador;toalla
+Discoteca|noche;baile;música;copas;luces
+Gasolinera|coche;gasolina;carretera;repostar;tienda
+Hotel|vacaciones;habitación;dormir;viaje;recepción
+Farmacia|medicinas;cruz;enfermos;mostrador;receta
+Cementerio|muertos;silencio;flores;tumbas;miedo
+Granja|animales;campo;tractor;vacas;gallinas
+Mercado|puestos;comida;compras;gente;frutas
 ## tecnologia|💻|Tecnología
-Móvil|pantalla;llamadas;WhatsApp;cargar;bolsillo
-Ordenador|teclado;ratón;pantalla;Windows;archivos
-WiFi|router;contraseña;conexión;señal;casa
-Auriculares|música;cable;orejas;sonido;bluetooth
-Cargador|enchufe;batería;cable;móvil;USB
-Videojuego|consola;mando;niveles;pantalla;jugar
-Drone|volar;cámara;hélices;mando;aéreo
-Robot|metal;autómata;programado;Wall-E;máquina
-Inteligencia Artificial|ChatGPT;robots;aprendizaje;algoritmo;futuro
-Cámara|foto;objetivo;flash;trípode;disparar
-Smartwatch|muñeca;pasos;notificaciones;Apple;pulsera
-Impresora|tinta;papel;folios;atasco;imprimir
-Televisión inteligente|apps;Netflix;mando;pantalla plana;salón
-Bluetooth|inalámbrico;emparejar;corto alcance;azul;conectar
-Teclado|teclas;escribir;QWERTY;ordenador;mayúsculas
-Ratón|clic;rueda;cable;cursor;alfombrilla
-Satélite|órbita;espacio;GPS;señal;Tierra
-Bitcoin|criptomoneda;minería;digital;valor;blockchain
-Realidad virtual|gafas;inmersión;simulación;casco;3D
-Antivirus|protección;virus;escaneo;seguridad;ordenador
-Emoji|caritas;WhatsApp;amarillo;mensaje;expresión
-Pen drive|USB;almacenar;pequeño;archivos;llavero
-Cohete espacial|despegue;SpaceX;astronautas;combustible;Marte
-Calculadora|números;botones;sumar;examen;científica
+Móvil|llamadas;pantalla;mensajes;bolsillo;redes
+Ordenador|pantalla;teclado;trabajo;internet;mesa
+WiFi|internet;casa;conexión;contraseña;router
+Auriculares|música;oídos;cable;escuchar;móvil
+Cargador|enchufe;móvil;batería;cable;energía
+Videojuego|consola;jugar;mando;pantalla;diversión
+Drone|volar;cámara;mando;cielo;moderno
+Robot|metal;máquina;futuro;ciencia;automático
+Inteligencia Artificial|ChatGPT;futuro;ordenadores;robots;inteligente
+Cámara|fotos;vídeo;lente;recuerdos;flash
+Smartwatch|muñeca;reloj;pantalla;pasos;moderno
+Impresora|papel;tinta;oficina;imprimir;ordenador
+Televisión inteligente|salón;pantalla;series;mando;apps
+Bluetooth|inalámbrico;conexión;auriculares;móvil;azul
+Teclado|ordenador;teclas;escribir;letras;mesa
+Ratón|ordenador;clic;mesa;cursor;mano
+Satélite|espacio;órbita;señal;GPS;lejos
+Bitcoin|dinero;internet;moneda;digital;inversión
+Realidad virtual|gafas;juegos;mundo;3D;futuro
+Antivirus|ordenador;protección;seguridad;limpiar;programa
+Emoji|móvil;mensajes;caritas;amarillo;chat
+Pen drive|archivos;ordenador;pequeño;USB;guardar
+Cohete espacial|espacio;despegue;NASA;astronautas;fuego
+Calculadora|números;matemáticas;sumar;examen;pantalla

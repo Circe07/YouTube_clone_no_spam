@@ -1,100 +1,100 @@
 ## animales|🐾|Animales
-León|rey;melena;sabana;rugido;selva
-Elefante|trompa;colmillos;gigante;memoria;África
-Jirafa|cuello;manchas;alta;hojas;sabana
-Delfín|inteligente;mar;saltar;sonar;mamífero
-Pingüino|hielo;frac;Antártida;nadar;huevo
-Cocodrilo|lágrimas;reptil;pantano;mandíbula;río
-Búho|noche;sabio;ojos;plumas;hu hu
-Canguro|bolsa;Australia;saltar;boxeo;cría
-Pulpo|tentáculos;tinta;ocho;mar;ventosas
-Murciélago|cueva;noche;alas;sonar;vampiro
-Tortuga|caparazón;lenta;longeva;huevos;isla
-Abeja|miel;colmena;reina;polen;aguijón
-Lobo|aullido;manada;luna;bosque;feroz
-Oso|invernar;miel;garras;pardo;cueva
-Mono|plátano;árbol;cola;selva;travieso
-Serpiente|veneno;escamas;silbido;arrastrarse;mordisco
-Caballo|galope;herradura;establo;montar;crines
-Gallina|huevos;corral;granja;plumas;cacarear
-Tiburón|aleta;dientes;océano;peligro;película
-Mariposa|metamorfosis;alas;flores;oruga;colores
-Camello|joroba;desierto;sed;dromedario;caravana
-Zorro|astuto;cola;naranja;bosque;fábula
-Cerdo|barro;granja;jamón;gruñir;rosa
-Loro|repetir;plumas;pirata;tropical;hablar
+León|selva;rey;fuerte;grande;peligroso
+Elefante|grande;gris;trompa;pesado;zoo
+Jirafa|alta;cuello;manchas;zoo;África
+Delfín|mar;inteligente;nadar;saltar;agua
+Pingüino|frío;hielo;blanco y negro;nadar;polo
+Cocodrilo|río;peligroso;dientes;verde;agua
+Búho|noche;bosque;ojos;ave;sabio
+Canguro|saltar;Australia;bolsa;marrón;cría
+Pulpo|mar;tentáculos;comida;ocho;marisco
+Murciélago|noche;volar;cueva;oscuro;miedo
+Tortuga|lenta;caparazón;verde;mar;vieja
+Abeja|miel;picar;volar;flores;amarilla
+Lobo|bosque;aullar;manada;luna;salvaje
+Oso|bosque;grande;peludo;fuerte;invierno
+Mono|árbol;plátano;saltar;selva;travieso
+Serpiente|veneno;reptil;miedo;arrastrarse;largo
+Caballo|montar;correr;granja;rápido;campo
+Gallina|granja;huevos;plumas;corral;comer
+Tiburón|mar;peligro;dientes;miedo;playa
+Mariposa|volar;colores;alas;bonita;jardín
+Camello|desierto;calor;sed;arena;lento
+Zorro|astuto;bosque;naranja;listo;cola
+Cerdo|granja;rosa;jamón;sucio;barro
+Loro|hablar;colores;plumas;tropical;jaula
 ## comida|🍕|Comida
-Pizza|Italia;horno;queso;porciones;repartidor
-Hamburguesa|pan;carne;fast food;patatas;ketchup
-Paella|arroz;Valencia;azafrán;sartén;mariscos
-Tortilla|patata;huevo;cebolla;española;cuajada
-Sushi|arroz;pescado crudo;Japón;palillos;alga
-Tacos|México;tortilla;picante;salsa;carne
-Lasaña|capas;bechamel;pasta;horno;Garfield
-Croquetas|bechamel;fritas;jamón;abuela;rebozado
-Gazpacho|frío;tomate;verano;Andalucía;sopa
-Helado|cucurucho;frío;sabores;verano;derretirse
-Chocolate|cacao;tableta;dulce;negro;fondue
-Queso|vaca;curado;ratón;leche;agujeros
-Jamón|pata;cerdo;curado;ibérico;bocadillo
-Pollo frito|crujiente;cubo;muslo;rebozado;aceite
-Ensalada|lechuga;aliño;verde;dieta;tomate
-Espaguetis|pasta;boloñesa;tenedor;Italia;salsa
-Pan|horno;barra;migas;tostada;baguette
-Tarta|cumpleaños;velas;horno;porción;nata
-Churros|chocolate;desayuno;aceite;feria;azúcar
-Palomitas|cine;maíz;mantequilla;microondas;salado
-Huevo frito|sartén;yema;aceite;desayuno;clara
-Bocadillo|pan;merienda;fiambre;recreo;envolver
-Donut|agujero;glaseado;azúcar;rosquilla;Homer
-Kebab|döner;giratorio;salsa;pita;noche
+Pizza|queso;Italia;redonda;cena;horno
+Hamburguesa|carne;pan;fast food;patatas;menú
+Paella|arroz;España;domingo;marisco;familia
+Tortilla|huevo;patata;España;cena;bar
+Sushi|pescado;Japón;arroz;crudo;restaurante
+Tacos|México;picante;carne;salsa;mano
+Lasaña|pasta;Italia;queso;capas;horno
+Croquetas|fritas;jamón;casa;aperitivo;crujiente
+Gazpacho|frío;tomate;verano;sopa;Andalucía
+Helado|frío;verano;dulce;postre;sabores
+Chocolate|dulce;marrón;postre;cacao;niños
+Queso|leche;amarillo;olor;tabla;cena
+Jamón|cerdo;España;bocadillo;sal;tabla
+Pollo frito|crujiente;fast food;aceite;cena;menú
+Ensalada|verde;sano;lechuga;verano;dieta
+Espaguetis|pasta;salsa;Italia;tenedor;cena
+Pan|desayuno;harina;harina;barra;comer
+Tarta|dulce;cumpleaños;postre;porción;fiesta
+Churros|chocolate;desayuno;dulce;fritos;feria
+Palomitas|cine;maíz;sal;película;snack
+Huevo frito|desayuno;sartén;yema;aceite;cocina
+Bocadillo|pan;merienda;recreo;comer;jamón
+Donut|dulce;redondo;azúcar;desayuno;americano
+Kebab|noche;carne;salsa;pan;turco
 ## frutas|🍎|Frutas y verduras
-Manzana|Newton;Adán y Eva;roja;pepitas;sidra
-Plátano|mono;amarillo;cáscara;Canarias;banana
-Fresa|roja;nata;semillas;pequeña;mermelada
-Sandía|verano;pepitas;verde;rojo;playa
-Piña|tropical;pinchos;pizza;Hawái;corona
-Uvas|Nochevieja;vino;racimo;pasas;doce
-Naranja|zumo;cítrico;gajos;vitamina C;piel
-Limón|ácido;amarillo;limonada;agrio;sal
-Aguacate|guacamole;hueso;verde;tostada;cremoso
-Tomate|ensalada;salsa;rojo;ketchup;huerto
-Patata|tubérculo;fritas;tortilla;puré;tierra
-Zanahoria|naranja;conejo;vista;raíz;rallada
-Cebolla|llorar;capas;sofrito;picante;piel
-Pimiento|rojo;asar;relleno;verde;picante
-Brócoli|arbolito;verde;verdura;asco;vapor
-Maíz|mazorca;palomitas;amarillo;granos;tortita
-Cereza|rabo;rojo;hueso;pareja;pastel
-Melón|jamón;verano;dulce;redondo;pepitas
-Coco|playa;palmera;agua;rallado;duro
-Kiwi|peludo;verde;Nueva Zelanda;vitamina;mitad
-Champiñón|seta;bosque;ajillo;blanco;hongo
-Ajo|vampiros;diente;olor;ajillo;cabeza
-Calabaza|Halloween;naranja;sopa;linterna;otoño
-Mango|tropical;hueso;amarillo;jugoso;India
+Manzana|roja;fruta;árbol;sana;postre
+Plátano|amarillo;mono;fruta;pelar;Canarias
+Fresa|roja;dulce;pequeña;nata;verano
+Sandía|verano;grande;verde;agua;playa
+Piña|tropical;pinchos;amarilla;pizza;dulce
+Uvas|vino;Nochevieja;pequeñas;racimo;morada
+Naranja|zumo;vitamina;cítrico;redonda;pelar
+Limón|ácido;amarillo;agrio;zumo;sal
+Aguacate|verde;tostada;sano;cremoso;hueso
+Tomate|rojo;ensalada;salsa;huerto;verdura
+Patata|fritas;tortilla;tierra;puré;verdura
+Zanahoria|naranja;conejo;vista;verdura;sana
+Cebolla|llorar;olor;capas;cocina;sofrito
+Pimiento|rojo;verde;verdura;picante;asado
+Brócoli|verde;verdura;sano;asco;niños
+Maíz|amarillo;palomitas;campo;granos;mazorca
+Cereza|roja;pequeña;dulce;hueso;verano
+Melón|verano;dulce;grande;fresco;jamón
+Coco|playa;tropical;duro;agua;blanco
+Kiwi|verde;fruta;vitamina;peludo;ácido
+Champiñón|seta;bosque;blanco;cocina;hongo
+Ajo|olor;cocina;vampiros;blanco;diente
+Calabaza|Halloween;naranja;otoño;sopa;grande
+Mango|tropical;dulce;amarillo;jugoso;fruta
 ## bebidas|🥤|Bebidas
-Café|cafeína;taza;mañana;espresso;grano
-Té|infusión;bolsita;Inglaterra;caliente;hojas
-Cerveza|espuma;barril;lúpulo;caña;rubia
-Vino|uva;tinto;bodega;copa;corcho
-Coca-Cola|chispa de la vida;burbujas;roja;refresco;negra
-Agua|sed;grifo;botella;H2O;mineral
-Zumo|naranja;fruta;exprimir;desayuno;vitamina
-Leche|vaca;desayuno;calcio;cartón;blanca
-Mojito|ron;menta;Cuba;hielo;lima
-Sangría|vino;fruta;verano;jarra;canela
-Batido|licuadora;pajita;fresa;cremoso;vaso
-Chocolate caliente|invierno;churros;taza;cacao;espeso
-Champán|burbujas;brindis;Nochevieja;corcho;francés
-Whisky|escocés;roca;destilado;barril;hielo
-Ginebra|tónica;enebro;copa;combinado;Londres
-Limonada|refrescante;verano;ácida;jarra;limón
-Horchata|chufa;Valencia;blanca;fresquita;dulce
-Tequila|México;sal;chupito;agave;limón
-Red Bull|energética;alas;lata;cafeína;examen
-Smoothie|fruta;espeso;sano;licuar;vaso
-Sidra|manzana;Asturias;escanciar;botella;burbujas
-Cóctel|barman;coctelera;sombrillita;mezcla;copa
-Mate|Argentina;calabaza;bombilla;yerba;infusión
-Granizado|hielo;limón;verano;pajita;frío
+Café|mañana;caliente;despertar;taza;amargo
+Té|caliente;infusión;hierbas;relajante;taza
+Cerveza|bar;amigos;fría;espuma;rubia
+Vino|copa;uva;cena;tinto;botella
+Coca-Cola|refresco;negra;burbujas;azúcar;fría
+Agua|sed;beber;transparente;botella;vida
+Zumo|naranja;fruta;desayuno;vitaminas;vaso
+Leche|blanca;vaca;desayuno;calcio;nevera
+Mojito|menta;verano;copa;ron;fresco
+Sangría|vino;fruta;verano;jarra;fiesta
+Batido|frío;fruta;dulce;pajita;vaso
+Chocolate caliente|invierno;dulce;taza;merienda;espeso
+Champán|burbujas;brindis;fiesta;Navidad;celebrar
+Whisky|fuerte;hielo;vaso;alcohol;caro
+Ginebra|tónica;copa;noche;alcohol;limón
+Limonada|fresca;ácida;verano;ácida;jarra
+Horchata|blanca;fresquita;verano;dulce;Valencia
+Tequila|México;sal;chupito;fuerte;fiesta
+Red Bull|energía;lata;cafeína;noche;examen
+Smoothie|fruta;sano;frío;espeso;vaso
+Sidra|manzana;burbujas;Asturias;Navidad;botella
+Cóctel|copa;fiesta;barra;hielo;verano
+Mate|Argentina;infusión;caliente;calabaza;amigos
+Granizado|hielo;frío;verano;pajita;limón

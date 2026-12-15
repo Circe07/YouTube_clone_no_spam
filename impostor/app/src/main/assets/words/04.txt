@@ -1,125 +1,125 @@
 ## anime|🍥|Anime y manga
-Naruto|ninja;Konoha;ramen;zorro;Hokage
-One Piece|piratas;Luffy;sombrero de paja;tesoro;goma
-Dragon Ball|Goku;esferas;Saiyan;kamehameha;Vegeta
-Attack on Titan|muros;gigantes;Eren;Levi;Titanes
-Death Note|cuaderno;Light;Ryuk;nombres;shinigami
-Demon Slayer|Tanjiro;demonios;espada;Nezuko;respiración
-My Hero Academia|Deku;quirks;héroes;UA;All Might
-Pokémon|Pikachu;entrenador;capturar;Ash;Kanto
-Sailor Moon|luna;guerreras;transformación;Tokio;varita
-Fullmetal Alchemist|alquimia;hermanos;piedra filosofal;Edward;armadura
-Hunter x Hunter|Gon;cazador;licencia;nen;Killua
-Jujutsu Kaisen|Gojo;maldiciones;Sukuna;hechiceros;dedos
-Bleach|shinigami;espada;Ichigo;almas;Soul Society
-Evangelion|robots;Shinji;ángeles;NERV;piloto
-Dr. Stone|ciencia;petrificación;Senku;aldea;Tsukasa
-Haikyuu|voleibol;Hinata;Karasuno;saltar;equipo
-Spy x Family|espía;Anya;falsa familia;Loid;telepatía
-Chainsaw Man|motosierra;demonios;Denji;Power;cabeza
-Tokyo Ghoul|devoradores;Kaneki;café;máscara;Tokio
-Cowboy Bebop|cazarrecompensas;jazz;Spike;nave;espacio
-Sword Art Online|videojuego;espada;Kirito;atrapados;realidad virtual
-One Punch Man|calvo;Saitama;un golpe;héroe;capa
-Totoro|bosque;gato;Ghibli;paraguas;autobús
-El viaje de Chihiro|Ghibli;espíritus;baños;Sin Cara;dragón
+Naruto|ninja;Japón;rubio;lucha;amistad
+One Piece|piratas;mar;aventura;largo;tesoro
+Dragon Ball|lucha;Goku;poderes;clásico;Japón
+Attack on Titan|gigantes;guerra;oscuro;muros;lucha
+Death Note|cuaderno;misterio;muerte;detective;oscuro
+Demon Slayer|demonios;espadas;lucha;familia;Japón
+My Hero Academia|héroes;poderes;colegio;jóvenes;lucha
+Pokémon|Pikachu;niños;capturar;monstruos;clásico
+Sailor Moon|chicas;luna;magia;clásico;transformación
+Fullmetal Alchemist|alquimia;hermanos;aventura;armadura;magia
+Hunter x Hunter|aventura;cazadores;lucha;amigos;poderes
+Jujutsu Kaisen|maldiciones;lucha;colegio;magia;oscuro
+Bleach|espadas;fantasmas;lucha;poderes;Japón
+Evangelion|robots;depresión;lucha;clásico;monstruos
+Dr. Stone|ciencia;aventura;inteligente;mundo;comedia
+Haikyuu|voleibol;deporte;equipo;colegio;saltar
+Spy x Family|espía;familia;comedia;niña;misión
+Chainsaw Man|motosierra;demonios;violento;oscuro;lucha
+Tokyo Ghoul|monstruos;oscuro;Tokio;sangre;miedo
+Cowboy Bebop|espacio;cazarrecompensas;jazz;clásico;aventura
+Sword Art Online|videojuego;espadas;virtual;atrapados;internet
+One Punch Man|calvo;héroe;fuerte;comedia;un golpe
+Totoro|bosque;Ghibli;niñas;gato;mágico
+El viaje de Chihiro|Ghibli;niña;espíritus;magia;fantasía
 ## hogar|🏠|Objetos del hogar
-Sofá|sentarse;salón;cojines;siesta;tele
-Nevera|frío;comida;puerta;luz;imanes
-Lavadora|ropa;centrifugado;detergente;tambor;calcetín
-Microondas|calentar;plato giratorio;minutos;pitido;palomitas
-Cama|dormir;sábanas;colchón;almohada;despertador
-Espejo|reflejo;baño;cristal;maquillaje;siete años
-Televisor|mando;canales;pantalla;salón;series
-Lámpara|luz;bombilla;mesilla;pantalla;encender
-Tostadora|pan;desayuno;resorte;quemar;tostadas
-Aspiradora|polvo;Roomba;enchufe;suelo;ruido
-Cepillo de dientes|pasta;dentífrico;baño;cerdas;boca
-Paraguas|lluvia;mango;abrir;olvidar;varillas
-Alfombra|suelo;pies;Aladdín;pelusa;persa
-Cortina|ventana;tela;barra;luz;cerrar
-Almohada|cabeza;plumas;cama;pelea;funda
-Escoba|barrer;bruja;polvo;mango;cerdas
-Reloj de pared|horas;péndulo;tic tac;agujas;cuco
-Llave|cerradura;bolsillo;perder;puerta;abrir
-Sartén|freír;mango;huevo;antiadherente;cocina
-Cuchillo|filo;cortar;cubiertos;mango;carne
-Taza|asa;café;desayuno;porcelana;beber
-Silla|patas;sentarse;respaldo;mesa;comedor
-Ducha|agua;gel;grifo;mampara;baño
-Plancha|arrugas;vapor;camisa;caliente;ropa
+Sofá|salón;sentarse;cómodo;tele;descansar
+Nevera|cocina;frío;comida;puerta;electrodoméstico
+Lavadora|ropa;limpiar;casa;agua;electrodoméstico
+Microondas|cocina;calentar;comida;rápido;electrodoméstico
+Cama|dormir;habitación;noche;cómoda;descansar
+Espejo|reflejo;baño;mirarse;cristal;pared
+Televisor|salón;pantalla;ver;mando;series
+Lámpara|luz;habitación;encender;noche;mesa
+Tostadora|desayuno;pan;cocina;caliente;electrodoméstico
+Aspiradora|limpiar;polvo;suelo;ruido;casa
+Cepillo de dientes|baño;boca;limpiar;mañana;pasta
+Paraguas|lluvia;mojarse;abrir;calle;olvidar
+Alfombra|suelo;salón;pies;suave;decoración
+Cortina|ventana;tela;luz;salón;cerrar
+Almohada|cama;cabeza;dormir;blanda;noche
+Escoba|barrer;limpiar;suelo;bruja;casa
+Reloj de pared|hora;casa;tiempo;números;sonido
+Llave|puerta;abrir;casa;bolsillo;perder
+Sartén|cocina;freír;huevo;aceite;fuego
+Cuchillo|cocina;cortar;afilado;peligro;cubiertos
+Taza|desayuno;café;beber;cocina;caliente
+Silla|sentarse;mesa;patas;comedor;madera
+Ducha|baño;agua;mañana;limpiarse;caliente
+Plancha|ropa;arrugas;caliente;camisa;casa
 ## ropa|👕|Ropa y accesorios
-Camiseta|manga corta;algodón;estampado;verano;talla
-Vaqueros|denim;bolsillos;azul;botones;pantalón
-Zapatillas|deporte;cordones;suela;correr;marca
-Sombrero|cabeza;ala;vaquero;sol;mago
-Gafas de sol|verano;lentes;moda;ojos;playa
-Bufanda|cuello;invierno;lana;frío;tejer
-Calcetines|pies;par;lavadora;perder;agujero
-Vestido|fiesta;falda;boda;tirantes;mujer
-Corbata|nudo;cuello;traje;oficina;seda
-Reloj|muñeca;hora;correa;pulsera;Rolex
-Mochila|espalda;colegio;cremallera;viaje;libros
-Chaqueta de cuero|rockero;motorista;negra;remaches;moto
-Bikini|playa;dos piezas;verano;piscina;bañador
-Botas|invierno;cuero;suela;lluvia;tacón
-Gorra|visera;cabeza;béisbol;sol;logo
-Cinturón|hebilla;pantalón;agujeros;cuero;cintura
-Pijama|dormir;cama;cómodo;noche;rayas
-Abrigo|invierno;largo;botones;frío;capa
-Guantes|dedos;frío;manos;par;lana
-Anillo|dedo;boda;oro;diamante;compromiso
-Collar|cuello;perlas;cadena;colgante;joya
-Chanclas|playa;verano;pies;dedos;goma
-Disfraz|Carnaval;máscara;Halloween;fiesta;otro
-Delantal|cocina;mancha;cuerda;chef;barbacoa
+Camiseta|verano;algodón;ropa;diaria;manga corta
+Vaqueros|azules;pantalón;diario;cómodos;ropa
+Zapatillas|deporte;pies;cómodas;correr;calzado
+Sombrero|cabeza;sol;verano;playa;campo
+Gafas de sol|verano;ojos;playa;moda;luz
+Bufanda|invierno;cuello;frío;lana;abrigo
+Calcetines|pies;par;lavadora;invierno;perder
+Vestido|mujer;fiesta;elegante;falda;verano
+Corbata|traje;cuello;oficina;boda;elegante
+Reloj|muñeca;hora;tiempo;pulsera;puntual
+Mochila|espalda;colegio;viaje;llevar;libros
+Chaqueta de cuero|moto;rockero;negra;invierno;duro
+Bikini|playa;verano;piscina;bañador;sol
+Botas|invierno;pies;lluvia;calzado;campo
+Gorra|cabeza;sol;deporte;calle;visera
+Cinturón|pantalón;cintura;cuero;hebilla;sujetar
+Pijama|dormir;noche;cama;cómodo;casa
+Abrigo|invierno;frío;calle;grueso;chaqueta
+Guantes|manos;frío;invierno;par;lana
+Anillo|dedo;boda;joya;oro;compromiso
+Collar|cuello;joya;cadena;regalo;perlas
+Chanclas|playa;verano;pies;piscina;cómodas
+Disfraz|fiesta;carnaval;niños;Halloween;máscara
+Delantal|cocina;cocinar;manchas;ropa;chef
 ## cuerpo|🫀|Cuerpo humano
-Corazón|latido;sangre;pecho;amor;bombear
-Cerebro|pensar;neuronas;cráneo;memoria;gris
-Pulmones|respirar;aire;oxígeno;pecho;tos
-Ojo|ver;pestañas;pupila;color;parpadeo
-Nariz|oler;fosas;moco;estornudo;cara
-Dientes|morder;caries;sonrisa;dentista;encías
-Lengua|gusto;saliva;hablar;húmeda;papilas
-Mano|dedos;palma;saludo;uñas;aplaudir
-Pie|dedos;talón;zapato;caminar;huella
-Estómago|digestión;hambre;ácido;barriga;rugido
-Hígado|órgano;vino;bilis;desintoxicar;derecho
-Riñón|filtrar;orina;par;espalda;transplante
-Columna vertebral|vértebras;espalda;dolor;postura;eje
-Rodilla|articulación;pierna;doblar;rótula;caída
-Codo|brazo;articulación;golpe;doblar;hueso de la risa
-Oreja|oír;lóbulo;pendiente;sordo;caracol
-Pelo|cabello;peine;canas;cortar;champú
-Piel|tacto;poros;arrugas;sudor;sol
-Huesos|esqueleto;calcio;fractura;duro;206
-Sangre|roja;venas;donar;plaquetas;herida
-Ombligo|barriga;cordón;agujero;bebé;vientre
-Cuello|cabeza;bufanda;torcer;garganta;jirafa
-Hombro|brazo;mochila;masaje;articulación;encoger
-Uñas|manicura;dedos;rascar;morder;esmalte
+Corazón|latir;amor;pecho;sangre;vida
+Cerebro|pensar;cabeza;inteligencia;memoria;órgano
+Pulmones|respirar;aire;pecho;tos;órgano
+Ojo|ver;cara;color;mirar;pestañas
+Nariz|oler;cara;moco;respirar;centro
+Dientes|boca;morder;dentista;blancos;sonrisa
+Lengua|boca;hablar;sabor;húmeda;sacar
+Mano|dedos;brazo;saludar;coger;cinco
+Pie|caminar;zapato;dedos;suelo;pierna
+Estómago|comer;barriga;hambre;digestión;dolor
+Hígado|órgano;alcohol;cuerpo;dolor;interior
+Riñón|órgano;orina;cuerpo;interior;pareja
+Columna vertebral|espalda;huesos;dolor;postura;recta
+Rodilla|pierna;doblar;caída;articulación;deporte
+Codo|brazo;doblar;golpe;articulación;mesa
+Oreja|oír;cabeza;pendiente;sonido;lado
+Pelo|cabeza;peinar;largo;champú;peluquería
+Piel|tocar;cuerpo;sol;suave;cubrir
+Huesos|esqueleto;duros;cuerpo;calcio;fractura
+Sangre|roja;venas;herida;corazón;vida
+Ombligo|barriga;centro;bebé;cuerpo;agujero
+Cuello|cabeza;bufanda;girar;jirafa;garganta
+Hombro|brazo;mochila;masaje;dolor;articulación
+Uñas|manos;cortar;esmalte;dedos;morder
 ## naturaleza|🌋|Naturaleza
-Volcán|lava;erupción;cráter;ceniza;Teide
-Océano|olas;sal;profundidad;ballenas;barcos
-Montaña|cima;escalar;nieve;altura;Everest
-Río|cauce;desembocar;agua;puente;pescar
-Desierto|arena;dunas;calor;oasis;camellos
-Selva|lianas;húmeda;monos;Amazonas;tropical
-Cascada|salto de agua;espuma;Niágara;caída;rocas
-Arcoíris|siete colores;lluvia;sol;tesoro;arco
-Tormenta|truenos;relámpagos;nubes;lluvia;paraguas
-Nieve|copos;muñeco;frío;blanca;esquí
-Huracán|viento;ojo;Caribe;destrucción;tormenta
-Terremoto|temblor;placas;Richter;sacudida;derrumbe
-Isla|mar;náufrago;palmera;rodeada;Robinson
-Cueva|murciélagos;oscura;estalactitas;roca;Platón
-Bosque|árboles;caperucita;setas;senderos;hojas
-Playa|arena;sombrilla;olas;toalla;verano
-Lago|agua dulce;patos;barca;calma;orilla
-Glaciar|hielo;Polo;derretirse;enorme;Alaska
-Aurora boreal|luces verdes;Noruega;norte;cielo;noche
-Tsunami|ola gigante;terremoto;Japón;mar;evacuar
-Rosa|espinas;San Valentín;pétalos;rojo;jardín
-Girasol|amarillo;semillas;sol;Van Gogh;campo
-Luna|noche;fases;satélite;marea;llena
-Estrella|cielo;brillar;fugaz;deseo;noche
+Volcán|lava;montaña;fuego;peligro;erupción
+Océano|agua;enorme;mar;azul;profundo
+Montaña|alta;nieve;subir;excursión;roca
+Río|agua;corriente;pescar;puente;mar
+Desierto|arena;calor;sed;seco;camellos
+Selva|árboles;animales;humedad;verde;peligro
+Cascada|agua;caída;río;ruido;naturaleza
+Arcoíris|colores;lluvia;cielo;sol;bonito
+Tormenta|lluvia;truenos;miedo;nubes;rayos
+Nieve|frío;blanca;invierno;montaña;esquiar
+Huracán|viento;tormenta;peligro;destrucción;Caribe
+Terremoto|temblor;peligro;suelo;edificios;miedo
+Isla|mar;playa;vacaciones;rodeada;palmeras
+Cueva|oscura;roca;murciélagos;miedo;montaña
+Bosque|árboles;verde;paseo;animales;naturaleza
+Playa|arena;verano;mar;sol;toalla
+Lago|agua;calma;montaña;barcas;paseo
+Glaciar|hielo;frío;montaña;polo;enorme
+Aurora boreal|luces;cielo;norte;colores;noche
+Tsunami|ola;peligro;mar;destrucción;miedo
+Rosa|flor;rojo;regalo;espinas;amor
+Girasol|flor;amarillo;sol;campo;semillas
+Luna|noche;cielo;redonda;blanca;brillar
+Estrella|cielo;noche;brillar;deseo;lejos

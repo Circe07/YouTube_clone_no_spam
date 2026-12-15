@@ -1,125 +1,125 @@
 ## paises|🌍|Países
-España|toros;flamenco;siesta;paella;Madrid
-Francia|torre;baguette;París;vino;Napoleón
-Italia|bota;pasta;Roma;góndola;Pisa
-Alemania|salchichas;Berlín;coches;Oktoberfest;muro
-Japón|sol naciente;samurái;sushi;Tokio;anime
-China|muralla;pandas;dragón;Pekín;arroz
-México|tacos;mariachi;sombrero;Aztecas;tequila
-Brasil|samba;Amazonas;carnaval;Río;café
-Argentina|tango;Messi;gaucho;Patagonia;asado
-Estados Unidos|Washington;libertad;Hollywood;hamburguesa;50 estrellas
-Reino Unido|Londres;Big Ben;lluvia;reina;té
-Egipto|pirámides;faraón;Nilo;momias;desierto
-India|Taj Mahal;curry;vacas;Ganges;Bollywood
-Rusia|Moscú;vodka;frío;Kremlin;enorme
-Australia|canguros;Sídney;surf;koala;isla
-Canadá|maple;hockey;Ottawa;frío;osos
-Portugal|fado;Lisboa;bacalao;vecino;pastel de nata
-Grecia|Atenas;dioses;islas;Partenón;feta
-Turquía|Estambul;kebab;alfombras;Bósforo;Ankara
-Suiza|relojes;chocolate;bancos;Alpes;neutral
-Colombia|café;Shakira;Bogotá;esmeraldas;cumbia
-Cuba|puros;La Habana;salsa;ron;coches antiguos
-Marruecos|Marrakech;té;zoco;Rabat;desierto
-Noruega|fiordos;Vikingos;aurora;Oslo;salmón
+España|sol;playa;paella;fiesta;Madrid
+Francia|París;queso;vino;torre;Europa
+Italia|pizza;pasta;Roma;bota;Europa
+Alemania|cerveza;Europa;coches;frío;Berlín
+Japón|sushi;Asia;tecnología;anime;Tokio
+China|Asia;muralla;enorme;arroz;dragón
+México|tacos;picante;sombrero;tequila;América
+Brasil|fútbol;samba;playa;carnaval;selva
+Argentina|carne;fútbol;Messi;tango;América
+Estados Unidos|Nueva York;grande;Hollywood;hamburguesa;dólares
+Reino Unido|Londres;lluvia;té;reina;Europa
+Egipto|pirámides;desierto;faraones;calor;arena
+India|vacas;curry;enorme;especias;Asia
+Rusia|frío;enorme;nieve;vodka;Moscú
+Australia|canguros;isla;surf;lejos;playa
+Canadá|frío;nieve;bosques;hockey;América
+Portugal|vecino;playa;Lisboa;bacalao;Europa
+Grecia|islas;mar;dioses;blanco;verano
+Turquía|kebab;Estambul;mezquitas;calor;vacaciones
+Suiza|chocolate;relojes;montañas;nieve;caro
+Colombia|café;Shakira;salsa;América;Bogotá
+Cuba|ron;playa;salsa;puros;Caribe
+Marruecos|desierto;té;calor;África;mercado
+Noruega|frío;nieve;fiordos;salmón;norte
 ## ciudades|🏙️|Ciudades
-Madrid|capital;Bernabéu;Retiro;Gran Vía;oso y madroño
-Barcelona|Sagrada Familia;Gaudí;Ramblas;Camp Nou;playa
-París|Torre Eiffel;amor;Louvre;croissant;Sena
-Londres|Big Ben;taxi negro;Támesis;niebla;autobús rojo
-Nueva York|Estatua de la Libertad;rascacielos;taxis;Central Park;manzana
-Roma|Coliseo;Vaticano;imperio;fuente;Trevi
-Tokio|neón;Shibuya;metro;manga;capital
-Venecia|canales;góndolas;carnaval;agua;máscaras
-Ámsterdam|bicicletas;canales;tulipanes;Rijksmuseum;Holanda
-Berlín|muro;Brandenburgo;capital;techno;currywurst
-Sevilla|Giralda;feria;flamenco;naranjas;Betis
-Valencia|fallas;paella;Turia;naranjas;mascletà
-Lisboa|tranvía;fado;puente;Tajo;colinas
-Río de Janeiro|Cristo Redentor;Copacabana;carnaval;favelas;samba
-Dubái|rascacielos;desierto;Burj Khalifa;lujo;petróleo
-Las Vegas|casinos;neón;apuestas;desierto;bodas
-Los Ángeles|Hollywood;playas;estrellas;cine;tráfico
-El Cairo|pirámides;Nilo;faraones;calor;Giza
-Moscú|Kremlin;Plaza Roja;frío;capital;cúpulas
-Estambul|dos continentes;mezquitas;bazar;Bósforo;gatos
-Bangkok|templos;tuk-tuk;mercado flotante;Tailandia;picante
-Sídney|ópera;puerto;Australia;playa Bondi;puente
-Praga|puente de Carlos;cerveza;castillo;reloj astronómico;Chequia
-Buenos Aires|obelisco;tango;Boca;carne;Río de la Plata
+Madrid|capital;España;grande;tráfico;fútbol
+Barcelona|playa;Gaudí;fútbol;turistas;Cataluña
+París|amor;torre;moda;Francia;turistas
+Londres|lluvia;Big Ben;Inglaterra;taxi;niebla
+Nueva York|rascacielos;taxis;grande;Estados Unidos;luces
+Roma|historia;Italia;Coliseo;pizza;ruinas
+Tokio|Japón;luces;grande;tecnología;metro
+Venecia|canales;agua;barcos;turistas;Italia
+Ámsterdam|bicicletas;canales;Holanda;tulipanes;turistas
+Berlín|Alemania;muro;capital;historia;fiesta
+Sevilla|Andalucía;calor;feria;flamenco;naranjas
+Valencia|paella;playa;fallas;naranjas;mar
+Lisboa|Portugal;colinas;tranvía;mar;turistas
+Río de Janeiro|Brasil;carnaval;playa;samba;fútbol
+Dubái|lujo;desierto;rascacielos;calor;dinero
+Las Vegas|casinos;luces;apuestas;fiesta;desierto
+Los Ángeles|Hollywood;playa;coches;cine;sol
+El Cairo|Egipto;pirámides;calor;desierto;enorme
+Moscú|Rusia;frío;capital;nieve;plaza
+Estambul|Turquía;mezquitas;mercado;puente;turistas
+Bangkok|Tailandia;calor;mercado;templos;turistas
+Sídney|Australia;playa;puerto;ópera;lejos
+Praga|cerveza;Europa;castillo;turistas;bonita
+Buenos Aires|Argentina;tango;fútbol;carne;capital
 ## profesiones|👷|Profesiones
-Médico|bata;hospital;estetoscopio;receta;guardia
-Bombero|manguera;camión rojo;casco;fuego;sirena
-Policía|placa;multa;patrulla;ley;uniforme
-Profesor|pizarra;clase;examen;notas;tiza
-Cocinero|gorro;fogones;cuchillo;restaurante;recetas
-Piloto|avión;cabina;vuelo;uniforme;aterrizar
-Abogado|juicio;ley;traje;defender;toga
-Camarero|bandeja;propina;bar;comanda;mesa
-Peluquero|tijeras;secador;corte;espejo;champú
-Electricista|cables;luz;enchufe;corriente;fusible
-Fontanero|tuberías;grifo;llave inglesa;fuga;atasco
-Taxista|carrera;taxímetro;ciudad;volante;tarifa
-Cantante|micrófono;concierto;voz;álbum;fama
-Actor|escenario;guion;cámara;personaje;película
-Astronauta|cohete;gravedad;traje;espacio;NASA
-Arquitecto|planos;edificio;diseño;maqueta;obra
-Dentista|muelas;empaste;sillón;caries;taladro
-Veterinario|mascotas;vacunas;clínica;animales;perro
-Periodista|noticias;entrevista;micrófono;prensa;reportaje
-Cartero|cartas;bicicleta;buzón;paquetes;reparto
-Granjero|tractor;cosecha;campo;vacas;establo
-Soldador|chispas;máscara;metal;taller;unir
-Fotógrafo|cámara;flash;retrato;objetivo;revelar
-Mecánico|taller;motor;aceite;herramientas;coche
+Médico|hospital;bata;salud;enfermos;ayudar
+Bombero|fuego;casco;camión;rescate;valiente
+Policía|ley;uniforme;multa;seguridad;coche
+Profesor|clase;colegio;enseñar;examen;pizarra
+Cocinero|cocina;restaurante;comida;recetas;fuego
+Piloto|avión;volar;uniforme;viaje;cielo
+Abogado|juicio;ley;traje;defender;dinero
+Camarero|bar;restaurante;mesas;propina;servir
+Peluquero|pelo;tijeras;corte;espejo;cliente
+Electricista|luz;cables;corriente;casa;arreglar
+Fontanero|agua;tuberías;arreglar;casa;grifo
+Taxista|coche;ciudad;conducir;viaje;noche
+Cantante|música;voz;concierto;fama;escenario
+Actor|cine;película;fama;personaje;escenario
+Astronauta|espacio;cohete;Luna;traje;NASA
+Arquitecto|casas;edificios;planos;diseño;obra
+Dentista|dientes;boca;miedo;consulta;taladro
+Veterinario|animales;mascotas;perros;clínica;cuidar
+Periodista|noticias;televisión;entrevista;periódico;preguntas
+Cartero|cartas;paquetes;casa;reparto;calle
+Granjero|campo;animales;tractor;granja;cosecha
+Soldador|metal;fuego;chispas;fábrica;taller
+Fotógrafo|cámara;fotos;boda;imágenes;flash
+Mecánico|coche;taller;motor;arreglar;aceite
 ## deportes|⚽|Deportes
-Fútbol|balón;gol;portero;árbitro;Mundial
-Baloncesto|canasta;NBA;dribling;triple;aro
-Tenis|raqueta;red;Wimbledon;set;pista
-Natación|piscina;crol;gorro;braza;carriles
-Boxeo|guantes;ring;nocaut;asaltos;saco
-Ciclismo|bicicleta;Tour;pedales;pelotón;maillot
-Golf|hoyo;palo;green;birdie;caddie
-Voleibol|red;saque;remate;playa;set
-Rugby|ovalado;melé;ensayo;placaje;Nueva Zelanda
-Esquí|nieve;pista;bastones;montaña;slalom
-Surf|ola;tabla;playa;neopreno;Hawái
-Atletismo|pista;maratón;relevos;salto;cronómetro
-Balonmano|portería;lanzar;pivote;pabellón;siete
-Béisbol|bate;guante;home run;Estados Unidos;diamante
-Judo|kimono;tatami;cinturón;Japón;llave
-Esgrima|florete;máscara;estocada;duelo;blanco
-Gimnasia|barra;cinta;salto;medalla;flexibilidad
-Skateboard|monopatín;rampa;truco;ruedas;parque
-Pádel|pala;pared;pareja;pista de cristal;vibora
-Ajedrez|tablero;jaque mate;torre;rey;piezas
-Waterpolo|piscina;gorro;portería;agua;pelota
-Tiro con arco|diana;flecha;cuerda;precisión;Robin Hood
-Hockey|palo;disco;hielo;patines;Canadá
-Fórmula 1|boxes;Mónaco;neumáticos;casco;parrilla
+Fútbol|balón;gol;equipo;estadio;pelota
+Baloncesto|canasta;pelota;alto;equipo;NBA
+Tenis|raqueta;pelota;red;pista;Nadal
+Natación|piscina;agua;nadar;bañador;gorro
+Boxeo|golpes;guantes;ring;pelea;fuerte
+Ciclismo|bicicleta;carrera;ruedas;montaña;casco
+Golf|palo;campo;pelota;hoyo;césped
+Voleibol|red;pelota;playa;equipo;saltar
+Rugby|pelota;placaje;fuerte;equipo;barro
+Esquí|nieve;montaña;frío;pista;invierno
+Surf|olas;tabla;playa;mar;verano
+Atletismo|correr;pista;saltar;medalla;maratón
+Balonmano|pelota;portería;equipo;pabellón;lanzar
+Béisbol|bate;pelota;América;guante;estadio
+Judo|kimono;lucha;Japón;cinturón;suelo
+Esgrima|espada;duelo;máscara;blanco;esgrimista
+Gimnasia|flexible;saltos;cinta;medalla;niñas
+Skateboard|tabla;ruedas;calle;trucos;rampa
+Pádel|pala;pareja;pared;pista;amigos
+Ajedrez|tablero;piezas;pensar;rey;mente
+Waterpolo|piscina;pelota;agua;equipo;gorro
+Tiro con arco|flecha;diana;puntería;Robin Hood;concentración
+Hockey|palo;hielo;patines;equipo;disco
+Fórmula 1|coches;carrera;velocidad;circuito;pilotos
 ## futbol|🏟️|Fútbol
-Messi|Argentina;Barcelona;zurdo;Balón de Oro;10
-Cristiano Ronaldo|CR7;Portugal;Madrid;siuuu;goles
-Real Madrid|blancos;Bernabéu;Champions;merengues;Chamartín
-FC Barcelona|Camp Nou;culés;La Masia;azulgrana;Cruyff
-Atlético de Madrid|colchoneros;Cholo;rojiblancos;Metropolitano;Simeone
-Mbappé|Francia;velocidad;PSG;rápido;joven
-Neymar|Brasil;regates;peinados;caída;Santos
-Maradona|mano de Dios;Nápoles;10;zurdo;Argentina
-Pelé|O Rei;Brasil;tres mundiales;Santos;legendario
-Iniesta|Mundial 2010;Albacete;Barcelona;cerebro;gol
-Casillas|San Iker;portero;Madrid;Mundial;paradón
-Zidane|cabezazo;Francia;elegante;Madrid;entrenador
-Haaland|noruego;goles;Manchester;rubio;máquina
-Vinicius|Brasil;Madrid;extremo;baile;regate
-Lamine Yamal|joven;Barcelona;extremo;promesa;España
-Champions League|himno;orejona;copa;Europa;final
-Mundial|cada cuatro años;selecciones;copa;Qatar;final
-Penalti|once metros;portero;punto;tanda;fallar
-Fuera de juego|línea;VAR;asistente;bandera;delantero
-Tarjeta roja|expulsión;árbitro;ducha;falta;ver
-Portero|guantes;parada;portería;manos;pichichi
-Bernabéu|estadio;Madrid;blanco;Castellana;cesped
-Camp Nou|estadio;culés;enorme;Barcelona;Nou
-Liga|campeón;jornada;clasificación;Primera;temporada
+Messi|Argentina;10;genio;zurdo;Barcelona
+Cristiano Ronaldo|Portugal;goles;fuerte;fama;Madrid
+Real Madrid|blanco;Champions;capital;estadio;campeón
+FC Barcelona|azulgrana;Cataluña;Messi;Madrid;rival
+Atlético de Madrid|rojiblanco;capital;Cholo;equipo;rival
+Mbappé|Francia;rápido;joven;goles;París
+Neymar|Brasil;regates;fama;peinado;caídas
+Maradona|Argentina;leyenda;10;zurdo;mano
+Pelé|Brasil;leyenda;rey;mundial;antiguo
+Iniesta|España;Barcelona;mundial;centrocampista;gol
+Casillas|portero;España;Madrid;mundial;paradas
+Zidane|Francia;Madrid;elegante;entrenador;cabezazo
+Haaland|goles;rubio;alto;noruego;delantero
+Vinicius|Brasil;Madrid;regate;rápido;extremo
+Lamine Yamal|joven;Barcelona;promesa;extremo;España
+Champions League|Europa;copa;final;equipos;himno
+Mundial|selecciones;copa;cada cuatro años;final;países
+Penalti|portero;área;falta;gol;tanda
+Fuera de juego|árbitro;línea;VAR;delantero;polémica
+Tarjeta roja|expulsión;árbitro;falta;fuera;castigo
+Portero|guantes;portería;paradas;área;manos
+Bernabéu|estadio;Madrid;blanco;grande;campo
+Camp Nou|estadio;Barcelona;grande;azulgrana;campo
+Liga|campeonato;equipos;temporada;jornada;clasificación
