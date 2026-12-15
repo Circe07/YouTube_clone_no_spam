@@ -45,7 +45,9 @@ class RoundFactory(private val storage: Storage, private val random: Random = Ra
         val n = players.size
         val k = settings.impostors.coerceIn(1, maxImpostors(n))
         val impostors = (0 until n).shuffled(random).take(k).toSet()
-        return Round(category, word, hint, players, impostors, random.nextInt(n), settings.hintMode)
+        // Empieza siempre un jugador inocente: al impostor le resulta muy difícil hablar el primero.
+        val starter = (0 until n).filter { it !in impostors }.random(random)
+        return Round(category, word, hint, players, impostors, starter, settings.hintMode)
     }
 
     private fun pickHint(word: Word): String {

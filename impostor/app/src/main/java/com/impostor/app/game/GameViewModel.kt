@@ -97,7 +97,7 @@ class GameViewModel(app: Application) : AndroidViewModel(app) {
     }
 
     fun continueDebate() {
-        starter = alive.random(); discussRound++; votedOut = -1; screen = Screen.DISCUSS
+        starter = (alive.filter { it !in (round?.impostors ?: emptySet()) }.ifEmpty { alive }).random(); discussRound++; votedOut = -1; screen = Screen.DISCUSS
     }
 
     private fun finish(crewWins: Boolean, reason: String) { crewWon = crewWins; endReason = reason; screen = Screen.RESULT }
