@@ -1,0 +1,150 @@
+## peliculas|🎬|Películas
+Titanic|iceberg;barco;Jack y Rose;DiCaprio;puerta
+El Rey León|Simba;hakuna matata;sabana;Mufasa;Disney
+Harry Potter|varita;Hogwarts;mago;cicatriz;Quidditch
+Star Wars|sable láser;Fuerza;Darth Vader;galaxia;Yoda
+Jurassic Park|dinosaurios;ADN;isla;mosquito;T-Rex
+El Señor de los Anillos|Frodo;anillo;Mordor;hobbits;Gandalf
+Matrix|píldora roja;Neo;simulación;gafas negras;Morfeo
+Toy Story|Woody;Buzz;juguetes;Andy;Pixar
+Frozen|Elsa;nieve;Olaf;let it go;hermanas
+Shrek|ogro;pantano;burro;Fiona;verde
+Avatar|azules;Pandora;Na'vi;James Cameron;3D
+Los Vengadores|Thanos;equipo;Iron Man;guantelete;Marvel
+
+El Padrino|mafia;oferta;Corleone;Italia;rechazar
+Tiburón|playa;aleta;Spielberg;música;barco
+Parásitos|Corea;sótano;ricos;Oscar;familia
+Coco|Día de Muertos;guitarra;México;Miguel;música
+Buscando a Nemo|pez payaso;Dory;océano;acuario;Pixar
+Gladiator|arena;Roma;Máximo;espada;Coliseo
+Forrest Gump|bombones;correr;banco;Tom Hanks;pluma
+Joker|risa;escaleras;payaso;Gotham;Joaquin Phoenix
+Mario Bros|fontanero;seta;tuberías;Bowser;película
+Barbie|rosa;muñeca;Margot Robbie;Ken;Mattel
+Oppenheimer|bomba atómica;Nolan;física;Los Álamos;científico
+## series|📺|Series
+Breaking Bad|metanfetamina;Walter White;profesor;Albuquerque;cocina
+Juego de Tronos|dragones;trono de hierro;Invierno;Westeros;Stark
+Stranger Things|Upside Down;Eleven;gofres;años 80;Hawkins
+La Casa de Papel|Dalí;Profesor;banco;Bella Ciao;monos rojos
+Friends|Central Perk;sofá;Ross;seis amigos;Joey
+The Simpsons|Springfield;Homer;amarillos;donut;Bart
+Peaky Blinders|Birmingham;gorra;Tommy Shelby;gánsteres;Inglaterra
+Squid Game|juego;Corea;muñeca;verde;premio
+Los Soprano|mafia;Nueva Jersey;terapia;Tony;gánster
+The Office|oficina;Michael Scott;papel;falso documental;Dunder Mifflin
+Black Mirror|tecnología;distopía;episodios;Netflix;espejo
+Lost|isla;avión;humo negro;números;náufragos
+The Walking Dead|zombis;apocalipsis;Rick;sobrevivir;ballesta
+Money Heist|robo;máscara;Tokio;Berlín;atraco
+Vikingos|Ragnar;Valhalla;barcos;hachas;nórdico
+The Mandalorian|Baby Yoda;cazarrecompensas;casco;Star Wars;beskar
+Merlina|Wednesday;baile;Addams;trenzas;academia
+Dark|viajes en el tiempo;Winden;cueva;alemán;laberinto
+Élite|instituto;Las Encinas;fiesta;Madrid;uniformes
+The Big Bang Theory|Sheldon;científicos;Penny;sofá;friki
+How I Met Your Mother|Ted;paraguas amarillo;Barney;bar;madre
+Sherlock|detective;Baker Street;deducción;Watson;pipa
+El Juego del Calamar|Gi-hun;túnica verde;Corea;competición;premio
+Better Call Saul|abogado;Albuquerque;Jimmy;trampas;Breaking Bad
+## famosos|⭐|Famosos
+Shakira|caderas;Colombia;Waka Waka;Piqué;barrio
+Michael Jackson|moonwalk;guante;Thriller;rey del pop;Neverland
+Elvis Presley|rey del rock;Memphis;caderas;Las Vegas;Graceland
+Albert Einstein|relatividad;E=mc²;pelo;genio;lengua
+Leonardo da Vinci|Mona Lisa;inventor;Renacimiento;Última Cena;genio
+Picasso|cubismo;Guernica;Málaga;pintor;cuadros
+Cervantes|Quijote;escritor;manco;molinos;Lepanto
+Napoleón|Francia;emperador;bajito;Waterloo;sombrero
+Cleopatra|Egipto;reina;serpiente;Marco Antonio;belleza
+Mozart|Salzburgo;compositor;niño prodigio;Réquiem;peluca
+Beyoncé|Queen B;Destiny's Child;Jay-Z;cantante;Lemonade
+Taylor Swift|Swifties;gira;country;ex;bufandas
+Bad Bunny|Puerto Rico;conejo;reggaetón;gafas;Benito
+Rosalía|El mal querer;Motomami;flamenco;Barcelona;uñas
+Elon Musk|Tesla;SpaceX;cohetes;tuits;Marte
+Bill Gates|Microsoft;fundación;gafas;ricos;Windows
+Steve Jobs|Apple;cuello alto;iPhone;Cupertino;keynote
+Will Smith|Oscar;bofetada;Príncipe de Bel-Air;Men in Black;actor
+Chaplin|mudo;bigote;bastón;Charlot;cine
+Gandhi|India;pacifismo;sal;huelga;sandalias
+Marilyn Monroe|rubia;falda;Hollywood;lunar;Kennedy
+Messi y Cristiano|rivalidad;Balón de Oro;goleadores;estrellas;eternos
+Frida Kahlo|cejas;México;autorretratos;flores;pintora
+Freddie Mercury|Queen;bigote;Bohemian Rhapsody;micrófono;Wembley
+## superheroes|🦸|Superhéroes y villanos
+Spider-Man|telaraña;Peter Parker;Nueva York;tío Ben;araña
+Batman|Gotham;murciélago;Bruce Wayne;capa;Alfred
+Superman|Kriptonita;capa roja;volar;Clark Kent;Metrópolis
+Iron Man|Tony Stark;armadura;reactor;millonario;Marvel
+Hulk|verde;ira;Bruce Banner;fuerza;pantalones rotos
+Thor|martillo;rayo;Asgard;rubio;Loki
+Capitán América|escudo;supersoldado;estrella;Steve Rogers;bandera
+Wonder Woman|lazo;amazonas;Diana;brazaletes;DC
+Joker|Gotham;risa;payaso;Batman;caos
+Thanos|chasquido;guantelete;gemas;púrpura;titán
+Deadpool|mercenario;habla;rojo;chistes;Wade
+Wolverine|garras;Logan;X-Men;curación;adamantium
+Flash|velocidad;rayo;rojo;Barry Allen;correr
+Aquaman|Atlántida;tridente;mar;rey;DC
+Darth Vader|padre;respiración;casco negro;lado oscuro;Star Wars
+Loki|dios;travesuras;hermano;cuernos;mentiras
+Black Panther|Wakanda;vibranium;rey;felino;T'Challa
+Catwoman|gata;ladrona;látigo;Gotham;Selina
+Lex Luthor|calvo;millonario;enemigo;Superman;ciencia
+Harley Quinn|bate;arlequín;Joker;locura;coletas
+Doctor Strange|hechicero;capa;Tiempo;portales;Marvel
+Ant-Man|hormigas;diminuto;traje;Scott;tamaño
+Groot|árbol;Yo soy;guardianes;planta;Marvel
+Venom|simbionte;lengua;negro;Eddie Brock;dientes
+## videojuegos|🎮|Videojuegos
+Minecraft|bloques;creeper;pico;cubos;construir
+Fortnite|Battle Royale;bailes;pavos;isla;construir
+Mario Kart|caparazón;Nintendo;carreras;banana;Luigi
+Zelda|Link;Hyrule;espada;Ganon;Nintendo
+Pokémon|Pikachu;Pokéball;entrenador;evolución;Ash
+FIFA|ultimate team;fútbol;sobres;consola;EA
+GTA|robos;coches;Los Santos;policía;mundo abierto
+Among Us|tripulante;sospechoso;nave;sabotaje;rojo
+Tetris|piezas;líneas;encajar;ruso;cayendo
+Pac-Man|fantasmas;comecocos;amarillo;laberinto;puntos
+Sonic|erizo;anillos;velocidad;Sega;azul
+Call of Duty|disparos;guerra;multijugador;Warzone;soldado
+League of Legends|MOBA;campeones;Riot;nexus;invocador
+Candy Crush|caramelos;móvil;vidas;combinar;niveles
+Roblox|niños;avatar;Robux;juegos;mundos
+The Sims|casas;Plumbob;simoleones;vida;sims
+Super Mario|fontanero;monedas;Bowser;seta;princesa
+Clash Royale|cartas;torres;cofres;rey;Supercell
+Counter-Strike|bomba;terroristas;AWP;disparo;competitivo
+Valorant|agentes;Riot;spray;disparos;táctico
+Resident Evil|zombis;Umbrella;terror;mansión;Racoon
+Assassin's Creed|hoja oculta;salto de fe;capucha;historia;Ubisoft
+Free Fire|móvil;supervivencia;battle royale;diamantes;garena
+## dibujos|🧸|Dibujos y Disney
+Mickey Mouse|orejas;ratón;Disney;Minnie;guantes
+Bob Esponja|piña;Fondo de Bikini;esponja;Patricio;hamburguesa de cangrejo
+Pokémon|Pikachu;Ash;captura;Pokéball;anime
+Doraemon|gato cósmico;bolsillo;Nobita;cascabel;azul
+Los Simpson|Springfield;amarillo;Homer;familia;Duff
+Peppa Pig|rosa;charcos;George;cerdita;familia
+Tom y Jerry|persecución;gato;ratón;queso;Hanna-Barbera
+Dragon Ball|Goku;esferas;Saiyan;kamehameha;Vegeta
+Aladdín|lámpara;genio;alfombra;Jasmine;Agrabah
+La Sirenita|Ariel;mar;cola;Sebastián;Úrsula
+Blancanieves|manzana;siete enanitos;espejo;bruja;príncipe
+Cenicienta|zapatilla;carroza;medianoche;calabaza;madrastra
+Bella y Bestia|rosa;castillo;Bella;hechizo;Lumière
+Peter Pan|Nunca Jamás;niño;Campanilla;garfio;volar
+El Libro de la Selva|Mowgli;Baloo;Bagheera;Shere Khan;selva
+Dumbo|orejas;elefante;circo;pluma;volar
+Winnie the Pooh|miel;Piglet;Bosque de los Cien Acres;oso;Tigger
+Los Increíbles|familia;superpoderes;Pixar;Elastigirl;Dash
+Monstruos S.A.|Sullivan;Mike;puertas;gritos;Boo
+Cars|Rayo McQueen;carreras;Mate;Pixar;coches
+Up|globos;casa;Carl;perro;viejo
+Wall-E|robot;basura;Eva;Tierra;planta
+Scooby-Doo|Shaggy;misterio;fantasma;galleta;Mystery Machine
+Caillou|calvo;niño;canadiense;hermana;lloriqueo
+Los Pitufos|azules;setas;Gargamel;Papá Pitufo;gorro blanco

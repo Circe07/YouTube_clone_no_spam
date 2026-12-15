@@ -1,0 +1,125 @@
+## fiesta|🎉|Fiesta y celebraciones
+Cumpleaños|tarta;velas;regalos;soplar;felicidades
+Navidad|árbol;Papá Noel;turrón;regalos;villancicos
+Nochevieja|uvas;campanadas;champán;año nuevo;cotillón
+Halloween|disfraces;calabaza;truco o trato;miedo;31 de octubre
+Boda|novios;anillos;vestido blanco;banquete;arroz
+Carnaval|disfraz;comparsas;máscaras;desfile;confeti
+Año Nuevo|resolución;doce;celebrar;fuegos;brindis
+Despedida de soltero|último día;amigos;banda;borrachera;fiesta
+Barbacoa|brasas;carne;jardín;chorizo;verano
+Fuegos artificiales|cielo;explosión;colores;noche;pólvora
+Reyes Magos|roscón;cabalgata;Oriente;carbón;5 de enero
+San Fermín|toros;pañuelo rojo;Pamplona;encierro;blanco
+Fallas|Valencia;ninots;mascletà;fuego;pólvora
+Semana Santa|procesiones;pasos;capirotes;torrijas;cofradías
+Día de Muertos|México;calaveras;ofrendas;flores;altar
+Tomatina|Buñol;tomates;batalla;agosto;roja
+Piñata|palo;caramelos;ojos vendados;cumpleaños;romper
+Globos|helio;cumpleaños;inflar;pinchar;colores
+Confeti|papelitos;fiesta;lanzar;colores;celebración
+Pastel de bodas|pisos;novios;corte;nata;fondant
+Karaoke|micrófono;canciones;pantalla;desafinar;noche
+San Valentín|enamorados;14 de febrero;flores;rosas;cena
+Verbena|noche;orquesta;pueblo;verano;baile
+Botellón|plaza;vasos;noche;calle;amigos
+## escuela|🎒|Escuela
+Pizarra|tiza;profesor;clase;borrador;escribir
+Examen|nervios;notas;estudiar;suspenso;boli
+Mochila|libros;hombros;cremallera;peso;colegio
+Recreo|patio;bocadillo;pelota;timbre;juego
+Lápiz|punta;goma;grafito;sacapuntas;escribir
+Libro de texto|asignatura;páginas;deberes;editorial;capítulo
+Biblioteca|silencio;préstamos;libros;estudiar;carnet
+Uniforme|colegio;corbata;falda;jersey;igual
+Deberes|tarde;tarea;cuaderno;fastidio;casa
+Profesor|clase;pizarra;notas;explicar;examen
+Compás|círculos;geometría;punta;dibujo técnico;matemáticas
+Calculadora|números;examen;científica;sumas;pila
+Tijeras|cortar;manualidades;punta redonda;papel;pegamento
+Pegamento|barra;pegar;manualidades;dedos;cola
+Excursión|autobús;bocadillo;museo;compañeros;fuera
+Graduación|birrete;toga;diploma;fiesta;final
+Pupitre|mesa;silla;grafiti;clase;tapa
+Timbre|campana;sonido;recreo;fin de clase;suena
+Diccionario|palabras;definición;ABC;páginas;gordo
+Mapa|países;continentes;geografía;mundo;pared
+Cuaderno|espiral;hojas;apuntes;rayas;cuadros
+Rotuladores|colores;tapón;dibujar;tinta;punta fina
+Director|despacho;castigo;colegio;jefe;expulsión
+Selectividad|nota de corte;universidad;examen;junio;acceso
+## mitologia|🏛️|Mitología e historia
+Zeus|rayo;Olimpo;rey de dioses;Grecia;trueno
+Hércules|doce trabajos;fuerza;semidiós;músculos;Grecia
+Dragón|fuego;tesoro;escamas;caballero;alas
+Vampiro|colmillos;sangre;Drácula;ajo;noche
+Sirena|mitad pez;canto;marineros;mar;cola
+Minotauro|laberinto;Creta;toro;Teseo;monstruo
+Pegaso|caballo alado;constelación;Medusa;mitología;blanco
+Medusa|serpientes;piedra;mirada;gorgona;Perseo
+Thor|martillo;rayo;nórdico;Asgard;Odín
+Atlántida|isla perdida;Platón;sumergida;ciudad;mito
+Unicornio|cuerno;mágico;blanco;arcoíris;caballo
+Fénix|renacer;fuego;ceniza;ave;inmortal
+Titanic|iceberg;barco;1912;hundimiento;Atlántico
+Pirámides|faraones;Egipto;Giza;tumbas;desierto
+Imperio Romano|césares;legiones;Roma;acueductos;latín
+Vikingos|barcos;Valhalla;cuernos;nórdicos;hachas
+Caballeros medievales|armadura;espada;castillo;torneo;rey
+Cleopatra|Egipto;reina;serpiente;belleza;Antonio
+Cristóbal Colón|1492;carabelas;América;descubrimiento;Isabel
+Revolución Francesa|guillotina;1789;Bastilla;libertad;Robespierre
+Muro de Berlín|1989;división;caída;Alemania;grafitis
+Piratas|parche;loro;cofre;bandera negra;barco
+Samurái|katana;Japón;honor;armadura;bushido
+Rey Arturo|Excalibur;mesa redonda;Merlín;Camelot;espada
+## espacio|🚀|Espacio
+Luna|satélite;fases;cráteres;marea;Armstrong
+Sol|estrella;luz;calor;astro rey;día
+Marte|planeta rojo;rovers;Musk;marcianos;cuarto
+Júpiter|gigante;gas;mancha roja;planeta;lunas
+Saturno|anillos;gas;planeta;Titán;sexto
+Agujero negro|gravedad;nada escapa;horizonte;tragar;espacio
+Cometa|cola;hielo;Halley;órbita;brillante
+Galaxia|Vía Láctea;estrellas;espiral;millones;Andrómeda
+Astronauta|traje;gravedad cero;NASA;casco;cohete
+Satélite|órbita;GPS;antena;espacio;señal
+OVNI|extraterrestres;platillo;Área 51;luces;avistamiento
+Estación Espacial|ISS;órbita;astronautas;módulos;laboratorio
+Eclipse|sombra;Luna;Sol;oscuridad;gafas
+Constelación|Orión;estrellas;dibujo;zodíaco;mapa
+Meteorito|roca;cráter;impacto;dinosaurios;estrella fugaz
+Telescopio|lente;observar;Galileo;astrónomo;noche
+Vía Láctea|nuestra galaxia;espiral;estrellas;camino;leche
+Alien|verde;ET;extraterrestre;nave;antenas
+Cohete|despegue;combustible;NASA;lanzamiento;fuego
+Nebulosa|nube;estrellas;polvo;color;nacimiento
+Neptuno|azul;planeta;lejano;tridente;gas
+Plutón|planeta enano;Disney;lejano;hielo;corazón
+Big Bang|origen;universo;explosión;expansión;tiempo
+Rover|ruedas;Marte;exploración;robot;NASA
+## picante|🔥|Picante (+18 suave)
+Primera cita|nervios;cena;flores;impresionar;restaurante
+Beso|labios;pasión;película;boda;francés
+Resaca|dolor de cabeza;día después;agua;borrachera;cama
+Tinder|deslizar;citas;match;perfil;móvil
+Ex|pasado;ruptura;stalkear;recuerdos;pareja
+Ligar|conquistar;discoteca;mirada;número;coqueteo
+Sábanas|cama;noche;suaves;blancas;dormir
+Masaje|manos;aceite;relajar;espalda;spa
+Escote|moda;pecho;vestido;mirada;profundo
+Lencería|encaje;rojo;San Valentín;sorpresa;regalo
+Strip poker|ropa;cartas;apuesta;perder;desnudar
+Verdad o reto|fiesta;preguntas;botella;confesar;atrevimiento
+Pelea de pareja|gritos;celos;portazo;reconciliación;discusión
+Celos|ex;móvil;sospecha;pareja;desconfianza
+Luna de miel|recién casados;viaje;playa;hotel;romance
+Fiesta de piso|vasos;música;vecinos;madrugada;amigos
+Disfraz sexy|Halloween;fiesta;enfermera;atrevido;carnaval
+Cita a ciegas|desconocido;sorpresa;amigo;nervios;restaurante
+Perfume|olor;frasco;seducir;francés;spray
+Tatuaje|tinta;aguja;permanente;dibujo;piel
+Karaoke borracho|desafinar;micrófono;vergüenza;canción;barra
+Chupito|tequila;sal;trago;vaso pequeño;noche
+Llamar a tu ex|borracho;madrugada;error;móvil;arrepentirse
+Mensaje de buenas noches|móvil;cariño;enamorado;corazón;dormir
